@@ -1,5 +1,15 @@
 [
  {
+  "id": "116db755f60c6d42",
+  "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+  "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+  "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-04T23:36:57.000Z"
+ },
+ {
   "id": "a695ee3d0d0f671d",
   "title": "Curry back at Warriors practice; nears return from oblique injury",
   "summary": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
@@ -88,6 +98,16 @@
   "source": "The Guardian",
   "category": "Football",
   "date": "2026-12-04T23:05:26.000Z"
+ },
+ {
+  "id": "76ab983c8bae942c",
+  "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
+  "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+  "link": "https://www.skysports.com/football/news/12040/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
+  "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-04T23:00:00.000Z"
  },
  {
   "id": "7d2520999dc48721",
@@ -302,7 +322,7 @@
  {
   "id": "1fd52fc74af72ff9",
   "title": "Pochettino warns Fernandes to improve his 'manners' with referees",
-  "summary": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wednesday's defeat at Newcastle.",
+  "summary": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wednesday's defeat at Newcastle",
   "link": "https://www.skysports.com/football/news/12040/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-mauricio-pochettino_7424501.jpg?20261204191108",
   "source": "Sky Sports",
@@ -1978,25 +1998,5 @@
   "source": "The Guardian",
   "category": "Football",
   "date": "2026-12-02T22:04:39.000Z"
- },
- {
-  "id": "f30a7cc65dde7e24",
-  "title": "McBurnie extends fine scoring form as Hull share spoils with Nottingham Forest",
-  "summary": "Amid all the significant ramifications in play at the top and bottom of the Premier League table on Wednesday night, for Hull and Nottingham Forest this was a significant evening. Avoiding being dragged into a relegation battle would consti",
-  "link": "https://www.theguardian.com/football/2026/dec/02/hull-nottingham-forest-premier-league-match-report",
-  "image": "https://i.guim.co.uk/img/media/8e736721d2833cfe0be43841529c236c7dbde18a/288_0_3963_3171/master/3963.jpg?width=140&quality=85&auto=format&fit=max&s=d89489ad9968556c743b51e7f91799b8",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-02T22:03:05.000Z"
- },
- {
-  "id": "13eec52c6ae8c7f5",
-  "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
-  "summary": "The first Premier League goal of Bradley Barcola’s Liverpool career sent Andoni Iraola soaring into the Anfield sky and Sunderland to the depths of despair. It was a rescue act and a 95th‑minute winner combined. Misgivings were growing over",
-  "link": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
-  "image": "https://i.guim.co.uk/img/media/9f6a89df57b6843a0d39714e51fe3377724dee82/624_290_3315_2652/master/3315.jpg?width=140&quality=85&auto=format&fit=max&s=706ab8089f364ce4209d30429f7c293c",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-02T21:53:30.000Z"
  }
 ]
