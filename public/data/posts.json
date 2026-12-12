@@ -1,13 +1,623 @@
 [
  {
+  "id": "9040c969de36dcca",
+  "title": "5 Live Boxing with Steve Bunce",
+  "summary": "AJ beats Fury on points in Cardiff. Buncey and Natasha Jonas try to make sense of it all",
+  "link": "https://www.bbc.co.uk/sounds/play/m0035gzk?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pplsdq.jpg",
+  "source": "BBC Sport",
+  "category": "Boxing",
+  "date": "2026-12-12T10:07:00.000Z"
+ },
+ {
+  "id": "50bad655b37d5875",
+  "title": "Liverpool face in-form Leeds and Manchester City tackle Chelsea – matchday live",
+  "summary": "All the latest news before Saturday’s major action Today’s fixtures | Latest tables | And mail Sarah Chelsea will be without a myriad of stars including Lauren James, Mayra Ramirez and Melvine Malard because of injury. The manager Sonia Bom",
+  "link": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-face-in-form-leeds-and-manchester-city-tackle-chelsea-matchday-live",
+  "image": "https://i.guim.co.uk/img/media/9c4e48f2fcbe3b8acb29c41129e01acbbe0ad550/284_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=007ecafff44cffc4ea792dce8dc173ac",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-12T09:53:33.000Z"
+ },
+ {
+  "id": "dfe3b4151bc8b62f",
+  "title": "How the USWNT stacks up against group stage opponents",
+  "summary": "The USWNT's World Cup group is set. If the U.S. wants to win, here are the opponents it must beat this summer.",
+  "link": "https://www.espn.com/soccer/story/_/id/50751957/uswnt-world-cup-draw-group-usa-sweden-womens-opponents",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:51:49.000Z"
+ },
+ {
+  "id": "5053cceac01545c8",
+  "title": "USWNT gets Women's World Cup 'Group of Destiny' but it can't take it lightly",
+  "summary": "The USWNT playing Sweden at a World Cup was inevitable, but with the Republic of Ireland and the Philippines in Group H, it's clear there are no easy games anymore.",
+  "link": "https://www.espn.com/soccer/story/_/id/50758980/uswnt-women-world-cup-draw-group-usa-sweden",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:51:04.000Z"
+ },
+ {
+  "id": "56b0f0a1acf0822c",
+  "title": "✍️2027 Women's World Cup match schedule",
+  "summary": "Check out all the fixtures, features and results for the 2027 FIFA Women's World Cup in Brazil.",
+  "link": "https://www.espn.com/soccer/story/_/id/50752317/2027-fifa-women-world-cup-fixtures-schedule-match",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:24:34.000Z"
+ },
+ {
+  "id": "0e4e31b595d5a565",
+  "title": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+  "summary": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
+  "link": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:23:24.000Z"
+ },
+ {
+  "id": "7f7b69aa1a91741d",
+  "title": "ESPN ScoutCenter: Who is the left winger Arsenal need instead of Vinícius Júnior?",
+  "summary": "Arsenal are looking to sign a left winger in January, but given that Real Madrid's Vinícius Júnior is unlikely to arrive, who should the club target instead?",
+  "link": "https://www.espn.com/soccer/story/_/id/50713708/scoutcenter-arsenal-left-winger-transfer-options-vini-jr",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:23:02.000Z"
+ },
+ {
+  "id": "d2aafcb7ed8d06ad",
+  "title": "Emotional Joshua reflects on beating Fury",
+  "summary": "Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.",
+  "link": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09aa/live/6c55ee00-f60b-11f1-a11e-7d1d67700488.jpg",
+  "source": "BBC Sport",
+  "category": "Boxing",
+  "date": "2026-12-12T09:12:19.000Z"
+ },
+ {
+  "id": "58a2f0f36f31b937",
+  "title": "U.S. with 'score to settle' as Sweden awaits again at Women's World Cup",
+  "summary": "Sweden and the United States will meet again in 2027 for a record seventh straight Women's World Cup after being placed together into Group in Friday's draw.",
+  "link": "https://www.espn.com/soccer/story/_/id/50754295/womens-world-cup-draw-2027-usa-sweden-group-emma-hayes",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:06:56.000Z"
+ },
+ {
+  "id": "2148ff540edbec55",
+  "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+  "summary": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
+  "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:06:56.000Z"
+ },
+ {
+  "id": "e49a4cf631fc7ee6",
+  "title": "U.S. prodigy Sullivan 'blown away' by Man City star Cherki's endorsement",
+  "summary": "U.S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.\"",
+  "link": "https://www.espn.com/soccer/story/_/id/50754657/cavan-sullivan-usa-soccer-man-city-rayan-cherki",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:06:56.000Z"
+ },
+ {
+  "id": "81a276e18556b02d",
+  "title": "Wrexham boss 'almost lost for words' with referee as unbeaten run ends",
+  "summary": "Wrexham manager Phil Parkinson criticized referee Gavin Ward's performance after his side's seven-game unbeaten run came to an end with a 1-0 loss at Bolton.",
+  "link": "https://www.espn.com/soccer/story/_/id/50755676/wrexham-phil-parkinson-referee-bolton-wanderers-championship",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:06:56.000Z"
+ },
+ {
+  "id": "515e0eb318243d12",
+  "title": "USMNT's Brenden Aaronson out for 3 months after foot surgery",
+  "summary": "United States midfielder Brenden Aaronson has had foot surgery, Leeds coach Daniel Farke said Friday, and will miss three months of Premier League games.",
+  "link": "https://www.espn.com/soccer/story/_/id/50752467/usmnt-leeds-brenden-aaronson-3-months-foot-surgery",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:06:56.000Z"
+ },
+ {
+  "id": "09e71949ec0065c5",
+  "title": "Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
+  "summary": "Enzo Fernández said the opportunity to work again with Enzo Maresca was key to his record-breaking move from Chelsea to Manchester City.",
+  "link": "https://www.espn.com/soccer/story/_/id/50755622/enzo-fernandez-enzo-maresca-man-city",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:06:56.000Z"
+ },
+ {
+  "id": "87d71a697c5b3e82",
+  "title": "Poch warns injured United player: Miss a meeting, buy me dinner",
+  "summary": "Mauricio Pochettino has playfully warned one of his injured Manchester United players that he will have to buy him dinner if he misses another team meeting.",
+  "link": "https://www.espn.com/soccer/story/_/id/50751964/mauricio-pochettino-man-united-dinner-meeting",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:06:56.000Z"
+ },
+ {
+  "id": "814d6d1a6c8ba772",
+  "title": "World Cup winner Hugo Lloris retires from soccer after 3 seasons with LAFC",
+  "summary": "Goalkeeper Hugo Lloris has announced his retirement from football at age 39 after a 21-year career.",
+  "link": "https://www.espn.com/soccer/story/_/id/50753414/world-cup-winner-hugo-lloris-retires-3-seasons-lafc",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:06:56.000Z"
+ },
+ {
+  "id": "ed21c3d692946b9d",
+  "title": "McLaren fail to overturn Norris penalty at Abu Dhabi GP",
+  "summary": "McLaren's bid to overturn Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
+  "link": "https://www.skysports.com/f1/news/12040/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
+  "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lando-norris_7396808.jpg?20261104122757",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T09:06:00.000Z"
+ },
+ {
+  "id": "ee429a308736da1e",
+  "title": "World Cup predictions: Breaking down every group, must-see games",
+  "summary": "What are the top matches, and how will it all go down? Our experts look at each group and make predictions.",
+  "link": "https://www.espn.com/soccer/story/_/id/50733088/2027-womens-world-cup-draw-group-predictions-analysis",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:04:09.000Z"
+ },
+ {
+  "id": "e0ca2aa4a7618b7c",
+  "title": "One thing to know about the 29 qualified World Cup teams' tactics",
+  "summary": "The FIFA Women's World Cup lineup is almost complete as 29 of 32 teams are now confirmed. But what's one thing you need to know about each nation?",
+  "link": "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-12T09:00:25.000Z"
+ },
+ {
+  "id": "70cd8f1a413762a4",
+  "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+  "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c5/live/bb2df070-f568-11f1-9834-4106e3e29939.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-12T08:31:45.000Z"
+ },
+ {
   "id": "49505ed163193744",
   "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-  "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+  "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
   "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
   "source": "BBC Sport",
   "category": "Football",
-  "date": "2026-12-11T19:10:01.000Z"
+  "date": "2026-12-12T08:06:20.000Z"
+ },
+ {
+  "id": "02d75f9a3802009f",
+  "title": "'It was pretty easy!' - AJ and Hearn react to win over Fury",
+  "summary": "Anthony Joshua and Eddie Hearn react to the win over Tyson Fury at the Principality Stadium in Cardiff.",
+  "link": "https://www.skysports.com/watch/video/13622895/anthony-joshua-and-eddie-hearn-react-to-win-over-tyson-fury-it-was-pretty-easy",
+  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-boxing-aj-hearn-fury_7430988.jpg?20261212075112",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T08:00:00.000Z"
+ },
+ {
+  "id": "d2b5d8d00a07bbb9",
+  "title": "Maresca faces Chelsea reunion after bitter separation",
+  "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b218/live/1d872f20-f555-11f1-a3b0-edb0cfb0b68a.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-12T07:54:23.000Z"
+ },
+ {
+  "id": "4ae5078f69137abd",
+  "title": "Busy schedule exposes Liverpool squad - will they act in January?",
+  "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-12T07:33:23.000Z"
+ },
+ {
+  "id": "9b771578efd064dd",
+  "title": "Who am I? Plus today's other quizzes",
+  "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-12T07:01:02.000Z"
+ },
+ {
+  "id": "1c03e9efb6c13336",
+  "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+  "summary": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.",
+  "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f83e/live/7887bcb0-f5ea-11f1-b778-0da7cfac2053.jpg",
+  "source": "BBC Sport",
+  "category": "Boxing",
+  "date": "2026-12-12T06:21:30.000Z"
+ },
+ {
+  "id": "1c2179d392c0d3c3",
+  "title": "How quiet man Morrison put the boing back in the Baggies",
+  "summary": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/4e6f1ad0-ed8a-11f1-97fd-45a1fb62e199.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-12T06:11:05.000Z"
+ },
+ {
+  "id": "4047aa940278a8cf",
+  "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+  "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turni",
+  "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+  "image": "https://i.guim.co.uk/img/media/c8933c913644e412c3817e6111d64059e4db5142/0_0_3543_2835/master/3543.jpg?width=140&quality=85&auto=format&fit=max&s=0e186519b84628b7665b1cc33fff704d",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-12T06:00:33.000Z"
+ },
+ {
+  "id": "497f2de9ea964282",
+  "title": "Joshua rules out retirement, for himself and Fury",
+  "summary": "Anthony Joshua ruled out retirement for himself and Tyson Fury after his majority-decision victory at the Principality Stadium in Cardiff.",
+  "link": "https://www.skysports.com/boxing/news/12040/13622882/anthony-joshua-rules-out-retirement-for-himself-and-tyson-fury-its-tough-to-leave-the-game-ive-got-loads-left",
+  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-anthony-joshua-tyson-fury_7430973.jpg?20261212044123",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T06:00:00.000Z"
+ },
+ {
+  "id": "0a4c84128a07c052",
+  "title": "NBA Cup winners, losers and all-tourney team: Tatum, Wemby, more Year 4 standouts",
+  "summary": "With the 2026 NBA Cup in the books, Ben Golliver breaks down the best and worst from Year 4.",
+  "link": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:53:09.000Z"
+ },
+ {
+  "id": "1f643b48b16d63e1",
+  "title": "Tatum says no to Cup banner: Celtics' rafters reserved for NBA titles",
+  "summary": "Jayson Tatum said the rafters at TD Garden are \"reserved for retired numbers and championships\" and is opposed to raising a banner to commemorate the Celtics' NBA Cup title.",
+  "link": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:53:02.000Z"
+ },
+ {
+  "id": "b0131f16c9c4de29",
+  "title": "Spurs injuries mount as Fox (hamstring) exits, Harper (ankle) plays through pain",
+  "summary": "Spurs guard De'Aaron Fox was ruled out of the NBA Cup championship game after injuring his right hamstring in the third quarter Friday night.",
+  "link": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:53:02.000Z"
+ },
+ {
+  "id": "70ebf90f959903c1",
+  "title": "Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+  "summary": "NBA commissioner Adam Silver said Friday that the league's board of governors will meet next week to discuss the latest developments on the possible expansion to Las Vegas and Seattle in advance of a vote to approve a new franchise or franc",
+  "link": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:53:02.000Z"
+ },
+ {
+  "id": "c4b5956377bdc040",
+  "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
+  "summary": "The NBA admits it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the final buzzer.",
+  "link": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:53:02.000Z"
+ },
+ {
+  "id": "cb16040c4f3af553",
+  "title": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+  "summary": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas.",
+  "link": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:53:02.000Z"
+ },
+ {
+  "id": "4bcf2625b974aaf2",
+  "title": "Sources: NBA slam dunk contest winner to be awarded $1M Topps trading card",
+  "summary": "Fanatics Studios -- the NBA's new event producer -- will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the dunk contest at All-Star Weekend in Phoenix in February, sources told ESPN on Friday.",
+  "link": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:53:02.000Z"
+ },
+ {
+  "id": "a4ea6d28af0721f6",
+  "title": "👀 Lakers legend named 2027 Met Gala co-chair, thanks KAT",
+  "summary": "The Lakers' legend will make his Met Gala debut as a co-chair in May.",
+  "link": "https://www.espn.com/nba/story/_/id/50746147/met-gala-2027-magic-johnson-co-chair",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:53:02.000Z"
+ },
+ {
+  "id": "6873248a2f1069b6",
+  "title": "Grading both sides of the head-scratching Nets-Pelicans trade: Why did both teams do this deal?",
+  "summary": "We determine the on-court impact, financial implications and beyond as the league barrels toward the Feb. 11 trade deadline.",
+  "link": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-12T05:14:41.000Z"
+ },
+ {
+  "id": "793571f40d4c51e6",
+  "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+  "summary": "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.",
+  "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4840/live/6dbc4020-f5dc-11f1-ad62-0be69b23788b.jpg",
+  "source": "BBC Sport",
+  "category": "Boxing",
+  "date": "2026-12-12T04:32:38.000Z"
+ },
+ {
+  "id": "a04381fcfbe4ba33",
+  "title": "Joshua beats Fury as Cardiff superfight disappoints fans",
+  "summary": "Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.",
+  "link": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e366/live/a13173b0-f5e3-11f1-a11e-7d1d67700488.jpg",
+  "source": "BBC Sport",
+  "category": "Boxing",
+  "date": "2026-12-12T04:30:10.000Z"
+ },
+ {
+  "id": "35182048ddbd1862",
+  "title": "Highlights: Heavyweight humbling as Joshua and Fury finally settle rivalry",
+  "summary": "Anthony Joshua produced a vintage display of boxing skills to outwit and outpoint Tyson Fury in the heavyweight super fight at the Principality Stadium. Fury vs. Joshua is now available to watch globally, only on Netflix.",
+  "link": "https://www.skysports.com/watch/video/13622880/highlights-anthony-joshua-humbles-the-gypsy-king-aj-outwits-tyson-fury-in-tactical-battle",
+  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony_7430967.jpg?20261212035615",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T03:50:00.000Z"
+ },
+ {
+  "id": "0503641bc07d7660",
+  "title": "Joshua asks for forgiveness and vows to see daughter after defeating Fury",
+  "summary": "Anthony Joshua asked for forgiveness for not attending the birth of his daughter in the aftermath of his world title triumph over Tyson Fury.",
+  "link": "https://www.skysports.com/boxing/news/12040/13622848/anthony-joshua-asks-for-forgiveness-for-not-attending-daughters-birth-before-his-victory-over-tyson-fury-in-cardiff",
+  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-anthony-joshua-tyson-fury_7430960.jpg?20261212032305",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T03:45:00.000Z"
+ },
+ {
+  "id": "b594dcef75941536",
+  "title": "Haye: Fury suffered 'humiliation' in defeat to Joshua",
+  "summary": "David Haye says that Anthony Joshua subjected Tyson Fury to a \"humiliation\" as the London-born boxer defeated his arch-rival to become a three-time heavyweight world champion.",
+  "link": "https://www.skysports.com/boxing/news/12040/13622879/fury-vs-joshua-former-world-heavyweight-champion-david-haye-says-tyson-fury-was-subjected-to-a-humiliation-by-anthony-joshua",
+  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-tyson-fury-cardiff_7430964.jpg?20261212033222",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T03:35:00.000Z"
+ },
+ {
+  "id": "14e6fbc78b2d4dc2",
+  "title": "Highlights: Bakole DEMOLISHES Wilder with HUGE KO!",
+  "summary": "Martin Bakole proved he was too big and too powerful for Deontay Wilder as he knocked out the 'Bronze Bomber' in a brutal third round. Fury vs. Joshua is now available to watch globally, only on Netflix.",
+  "link": "https://www.skysports.com/watch/video/13622878/highlights-martin-bakole-demolishes-deontay-wilder-with-huge-ko",
+  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-wilder-deontay-martin_7430968.jpg?20261212040133",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T01:48:00.000Z"
+ },
+ {
+  "id": "828509d6610c6d52",
+  "title": "Cordina ends year with win on Fury-Joshua undercard",
+  "summary": "Former super-featherweight world champion Joe Cordina was given the win by all three judges to see off dangerous Mexican Mauricio Lara.",
+  "link": "https://www.bbc.co.uk/sport/boxing/articles/cqe87kx374ywo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e4d/live/8c7a74f0-f5b4-11f1-b509-89cfd8564a38.jpg",
+  "source": "BBC Sport",
+  "category": "Boxing",
+  "date": "2026-12-12T01:05:07.000Z"
+ },
+ {
+  "id": "f15fa9631f57506c",
+  "title": "Joshua upsets Fury but heavyweight mega-fight fails to ignite",
+  "summary": "Anthony Joshua defeated his arch-rival Tyson Fury to become a three-time heavyweight world champion.",
+  "link": "https://www.skysports.com/boxing/news/12040/13622824/anthony-joshua-beats-tyson-fury-to-become-three-time-world-champion-but-heavyweight-mega-fight-fails-to-ignite",
+  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony-joshua_7430952.jpg?20261212021106",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T01:00:00.000Z"
+ },
+ {
+  "id": "a1d2164f91c158d1",
+  "title": "Highlights: Cordina outpoints Lara after BOTH fighters are floored!",
+  "summary": "Joe Cordina and Mauricio Lara both exchanged knockdowns before the 'Welsh Wizard' triumphed on points in Cardiff. Fury vs. Joshua is now available to watch globally, only on Netflix.",
+  "link": "https://www.skysports.com/watch/video/13622876/highlights-joe-cordina-outpoints-mauricio-lara-after-both-fighters-are-floored",
+  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-cordina-mauricio_7430969.jpg?20261212040610",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-12T00:09:00.000Z"
+ },
+ {
+  "id": "d6b0d91c18437adb",
+  "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+  "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manche",
+  "link": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+  "image": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=140&quality=85&auto=format&fit=max&s=066dbce0255876975bd8afedad3941e8",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-12T00:01:12.000Z"
+ },
+ {
+  "id": "c55c563281a5a138",
+  "title": "Littler explains equipment U-turn to reverse TV title slump at Worlds",
+  "summary": "Luke Littler revealed he changed his darts to avert his recent slump in form after he cruised through to the second round of the World Darts Championship.",
+  "link": "https://www.skysports.com/darts/news/12040/13622870/luke-littler-explains-darts-change-to-gen1s-at-world-championship-to-reverse-recent-slump-in-form",
+  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-luke-littler-darts_7430925.jpg?20261211233144",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-11T23:40:00.000Z"
+ },
+ {
+  "id": "a04d4651efde31f3",
+  "title": "Papers: Arsenal hold further talks over Brazilian teenager",
+  "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+  "link": "https://www.skysports.com/football/news/12040/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+  "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-11T23:40:00.000Z"
+ },
+ {
+  "id": "b6b0097ed18f94f0",
+  "title": "Parkinson criticises referee in Wrexham defeat by Bolton",
+  "summary": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/872f/live/81cddbf0-f5af-11f1-a91f-914b36730f79.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-11T23:08:22.000Z"
+ },
+ {
+  "id": "c2a4eea03789c31b",
+  "title": "'Not sure how he gets games!' - Parkinson criticises ref after Wrexham denied pen",
+  "summary": "Wrexham manager Phil Parkinson criticised referee Gavin Ward in his post-match interview after his side were denied a penalty during their 1-0 defeat to Bolton.",
+  "link": "https://www.skysports.com/football/news/12040/13622866/wrexham-phil-parkinson-criticises-referee-gavin-ward-after-penalty-appeal-controversially-turned-down-in-defeat-to-bolton",
+  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-phil-parkinson-wrexham_7430919.jpg?20261211225903",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-11T23:00:00.000Z"
+ },
+ {
+  "id": "61ec4207e2eb79f6",
+  "title": "Northampton run in six tries to sink Stade Francais in Paris",
+  "summary": "Northampton ran in six tries to sink Stade Francais 38-31 in Paris and move top of pool four in the Champions Cup with their second straight win.",
+  "link": "https://www.skysports.com/rugby-union/news/12040/13622816/northampton-run-in-six-tries-to-sink-stade-francais-in-paris-and-move-top-of-pool-four-in-champions-cup",
+  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-northampton-saints_7430914.jpg?20261211224716",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-11T22:57:00.000Z"
+ },
+ {
+  "id": "5f80175d2f280ebe",
+  "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+  "summary": "How each team qualified, who will be favourites to progress to the knockout stage and which games to look out for Brazil begin their World Cup campaign at the Maracanã against 2023 co-hosts New Zealand and the draw has been kind to the host",
+  "link": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+  "image": "https://i.guim.co.uk/img/media/5c17dfe63071895ef8b0a19f4ddd25b0a92e06ff/1108_0_5502_4404/master/5502.jpg?width=140&quality=85&auto=format&fit=max&s=87804160ad00aa6f63438e6ebf2886c9",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-11T22:42:40.000Z"
+ },
+ {
+  "id": "c7e540c2493ed958",
+  "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
+  "summary": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5efe/live/b9f255d0-f5ad-11f1-a11e-7d1d67700488.png",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-11T22:11:22.000Z"
+ },
+ {
+  "id": "7da96b78f172abfb",
+  "title": "Former France and Spurs keeper Lloris retires at 39",
+  "summary": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e499/live/eefdda70-f5ac-11f1-a91f-914b36730f79.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-11T22:03:32.000Z"
+ },
+ {
+  "id": "cd82abc357bee2f8",
+  "title": "Northampton seize victory at Stade in Champions Cup",
+  "summary": "Northampton close in on the knockout stages of the Champions Cup as young guns Archie McParland and James Pater shine in a hard-fought victory away to Stade Francais in Paris.",
+  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d084/live/64c27950-f5ad-11f1-a91f-914b36730f79.jpg",
+  "source": "BBC Sport",
+  "category": "Rugby",
+  "date": "2026-12-11T22:01:45.000Z"
+ },
+ {
+  "id": "d5a9eba1a080c2af",
+  "title": "Hiddleston hat-trick helps Glasgow to Champions Cup win over Pau",
+  "summary": "Gregor Hiddleston grabs a hat-trick of tries as Glasgow Warriors secure a bonus-point win over French Top 14 leaders Pau in the Champions Cup.",
+  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cj3vg0k763veo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/981a/live/255a5e30-f5ae-11f1-a91f-914b36730f79.jpg",
+  "source": "BBC Sport",
+  "category": "Rugby",
+  "date": "2026-12-11T22:01:36.000Z"
+ },
+ {
+  "id": "3ed9bef1ce779e43",
+  "title": "Iling-Junior fires Bolton past Wrexham - and to fourth straight win",
+  "summary": "Bolton secured a fourth straight Championship win for the first time since March 2013 as they beat Wrexham 1-0 on Friday night.",
+  "link": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/report/560739",
+  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-samuel-iling-junior_7430878.jpg?20261211215636",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-11T22:00:00.000Z"
+ },
+ {
+  "id": "fae6cf6772be03ed",
+  "title": "WSL roundup: Arsenal sweep into post-Slegers era with dominant win at Everton",
+  "summary": "Alessia Russo’s double fires Gunners to a 4-1 victory Spurs up to joint-third after 1-0 win against Charlton Melissa Clarke-Reed got off to a solid start as interim head coach as she guided Arsenal to a mature 4-1 victory against Everton. T",
+  "link": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
+  "image": "https://i.guim.co.uk/img/media/3ba93d667550839995791f7f2621b0afcb714d56/0_102_2724_2179/master/2724.jpg?width=140&quality=85&auto=format&fit=max&s=922cdbbf64f4b2cbfa7f76915bbb96f2",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-11T21:42:21.000Z"
+ },
+ {
+  "id": "4510e05d88d3cf74",
+  "title": "Fox loses World Cup rights amid Netflix deal reports",
+  "summary": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3236/live/18fb9340-f5a7-11f1-87df-859f8295ad3c.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-11T21:20:47.000Z"
+ },
+ {
+  "id": "f933ce1e131f42cd",
+  "title": "Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife",
+  "summary": "Manager is content with Manchester City life and the hierarchy as he prepares to face club he left acrimoniously Enzo Maresca would like to talk about his Chelsea exit but, as he explains, he cannot. The Italian’s 18 months at Stamford Brid",
+  "link": "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets",
+  "image": "https://i.guim.co.uk/img/media/1e0d8a19788027eb5ba83ebb1cc14a33f0403828/327_166_2662_2129/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=df893f79cb089fc8f4608efc917f840e",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-11T20:00:14.000Z"
  },
  {
   "id": "657bf9725b03d6bf",
@@ -25,6 +635,16 @@
   "summary": "",
   "link": "https://www.skysports.com/boxing/live-blog/12040/13622766/anthony-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium",
   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony-joshua_7430665.jpg?20261211184809",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-11T18:35:00.000Z"
+ },
+ {
+  "id": "68b42e69777f4d06",
+  "title": "Have your say after Joshua beats Fury to win world title",
+  "summary": "",
+  "link": "https://www.skysports.com/boxing/live-blog/12040/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium",
+  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-anthony-joshua-cardiff_7430962.jpg?20261212033042",
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-11T18:35:00.000Z"
@@ -70,11 +690,21 @@
   "date": "2026-12-11T18:00:00.000Z"
  },
  {
+  "id": "f50c5d8368665bee",
+  "title": "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups",
+  "summary": "Streaming platform believed to have paid record $4bn Fox Sports labels loss of rights a blow for US soccer Netflix has won exclusive rights to broadcast the next two men’s World Cups in the United States in a major blow to Fifa’s long-term ",
+  "link": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+  "image": "https://i.guim.co.uk/img/media/2f8bdc9ab7fdf565964c662863eb27acf69a03c5/212_0_4400_3520/master/4400.jpg?width=140&quality=85&auto=format&fit=max&s=9d79ff1c6c6c764b0617f3914a8b9572",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-11T17:49:08.000Z"
+ },
+ {
   "id": "c5d7522b48bc5b31",
-  "title": "England drawn with Colombia for 2027 Women's World Cup",
+  "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
   "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
   "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/854c/live/b6bcd050-f58c-11f1-a177-cdd300155b36.jpg",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c997/live/da87ec70-f5b6-11f1-8195-9b194497d3ab.jpg",
   "source": "BBC Sport",
   "category": "Football",
   "date": "2026-12-11T17:44:45.000Z"
@@ -110,9 +740,19 @@
   "date": "2026-12-11T17:35:00.000Z"
  },
  {
+  "id": "dfee49d480aa09be",
+  "title": "Is Trey Murphy the big winner in Pelicans-Nets deal?",
+  "summary": "Eric Moody thinks Trey Murphy III has the most to gain after the Brooklyn Nets-New Orleans Pelicans trade.",
+  "link": "https://www.espn.com/fantasy/basketball/story/_/id/50752383/fantasy-basketball-trade-michael-porter-trey-murphy",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-11T17:20:43.000Z"
+ },
+ {
   "id": "8bf526e12018c2c2",
-  "title": "Premier League news: standards are ‘monster we created’, says Arteta; Alonso’s talks with Palmer and Rogers",
-  "summary": "Arsenal’s manager demands more from faltering side, while Chelsea stars have been spoken to after their late night out Continue reading...",
+  "title": "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
+  "summary": "Arsenal’s manager demands more from faltering side, while Liverpool head coach did not like what he saw from team Continue reading...",
   "link": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
   "image": "https://i.guim.co.uk/img/media/8908333ac0a8a289b31c17c275ea712cd0d81b79/86_0_4420_3536/master/4420.jpg?width=140&quality=85&auto=format&fit=max&s=348a8ec6d433fc9f3f852a416a28014c",
   "source": "The Guardian",
@@ -298,6 +938,16 @@
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-11T14:30:00.000Z"
+ },
+ {
+  "id": "a671a6b4b2d19f80",
+  "title": "NBA trade intel: What we're hearing on AD, Zion, Herro and more top targets",
+  "summary": "Brian Windhorst and Tim MacMahon examine the trade markets surrounding AD, Zion and six more stars.",
+  "link": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-11T14:25:18.000Z"
  },
  {
   "id": "d9a7d2dd89fdecd6",
@@ -490,6 +1140,16 @@
   "date": "2026-12-11T08:47:39.000Z"
  },
  {
+  "id": "66bc51b2bc1b6fc2",
+  "title": "The 100 best female footballers 2026: what we learned from the data",
+  "summary": "Bayern’s success is recognised as Arsenal representation plummets in the year’s ranking The 100 best female footballers in the world 2026 Sixty of the 100 best female footballers in the world from 2025 retained their place among the elite i",
+  "link": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
+  "image": "https://i.guim.co.uk/img/media/8fd543eac241188a8dd288546115f01841d4dd9d/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1e056bd7da3b7562d8cb6411270b43d5",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-11T08:00:11.000Z"
+ },
+ {
   "id": "88dbce1abf004364",
   "title": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
   "summary": "The London City Lionesses midfielder on a momentous year, capped by being voted the best female footballer in the world by the Guardian for a third time Alexia Putellas has been voted the best female footballer in the world 2026 by the Guar",
@@ -518,6 +1178,26 @@
   "source": "BBC Sport",
   "category": "Football",
   "date": "2026-12-11T07:45:43.000Z"
+ },
+ {
+  "id": "20458d8dcf9c63db",
+  "title": "Four big questions on the 2027 NBA draft: Is the race for No. 1 already over?",
+  "summary": "Jeremy Woo answers the big questions surrounding the 2027 NBA draft, including early impacts of the lottery.",
+  "link": "https://www.espn.com/nba/story/_/id/50732685/2027-nba-draft-questions-lottery-reform",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-11T07:32:23.000Z"
+ },
+ {
+  "id": "9591f5bf93bd4a52",
+  "title": "New 2027 mock draft: Who the Pelicans, Wizards take at the top",
+  "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
+  "link": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-11T07:32:23.000Z"
  },
  {
   "id": "665bf3563aecbc8d",
@@ -678,6 +1358,16 @@
   "source": "BBC Sport",
   "category": "Football",
   "date": "2026-12-10T22:25:55.000Z"
+ },
+ {
+  "id": "b965c0962d54ad94",
+  "title": "Young stars, rising potential and future faces of the league",
+  "summary": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut.",
+  "link": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-10T22:16:24.000Z"
  },
  {
   "id": "37dba811d2ac7279",
@@ -1050,6 +1740,16 @@
   "date": "2026-12-10T11:43:26.000Z"
  },
  {
+  "id": "8a9598fa5d57dd8d",
+  "title": "Through grief, change and a ring, KAT knows his 'value'. Do the Knicks?",
+  "summary": "As contract uncertainty looms, will Karl-Anthony Towns' play propel him to a new Knicks deal? There's still a lot to figure out.",
+  "link": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-10T11:41:30.000Z"
+ },
+ {
   "id": "8e6b438ead2d4a0c",
   "title": "The infantilising of women’s football fanbases is damaging the game’s growth | Suzanne Wrack",
   "summary": "Viral clip of WSL Football’s CEO Doucet prompted outpouring of frustration among fans who questioned cited ‘research’ Understanding the football fanbase, as it exists and where it can grow, is critical to the growth and development of the w",
@@ -1298,705 +1998,5 @@
   "source": "BBC Sport",
   "category": "Boxing",
   "date": "2026-12-10T00:17:00.000Z"
- },
- {
-  "id": "a7ab9defdc0fe5a7",
-  "title": "Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
-  "summary": "Talk will be about the abrupt disappearance of Arsenal’s defensive solidity and six games without a win. But teams are complex things There was once a dream that was the Arsenal defence. You could only whisper it. Anything more than a whisp",
-  "link": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
-  "image": "https://i.guim.co.uk/img/media/4437e9898c2b12081558487cf5b71530d61e68d9/400_68_4915_3932/master/4915.jpg?width=140&quality=85&auto=format&fit=max&s=3c6d67ae209f4ac0224a9e936b5630b8",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-10T00:03:38.000Z"
- },
- {
-  "id": "94030638ae15e219",
-  "title": "South Africa chase 209 to beat Bangladesh in first T20 - scorecard",
-  "summary": "Latest scorecard as South Africa face Bangladesh in the first T20 international in Kimberley.",
-  "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237005?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68cc/live/31512a30-f170-11f1-99a1-253766e7ad8b.png",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-10T00:00:00.000Z"
- },
- {
-  "id": "acfe672f7aa7dd65",
-  "title": "Championship roundup: Derby breeze past slumping Bristol City, Saints denied at the last",
-  "summary": "Derby beat Bristol City 3-0; Southampton 1-1 Burnley Portsmouth beat Preston 1-0; Lincoln stun Stoke 2-0 Oscar Fraulo’s first goal of the season put Derby County on their way to a vital 3-0 victory against fellow strugglers Bristol City at ",
-  "link": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
-  "image": "https://i.guim.co.uk/img/media/8a77038a511be0e6e8dc1d0296d88f5aa73a7ce4/514_142_2942_2356/master/2942.jpg?width=140&quality=85&auto=format&fit=max&s=e25c865c839fc6d2c0ac0b1813d3ce09",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T23:32:07.000Z"
- },
- {
-  "id": "c31645a7d836c64e",
-  "title": "Papers: Man Utd not expecting director of football to be in place for January",
-  "summary": "The top stories and transfer rumours from Thursday's newspapers...",
-  "link": "https://www.skysports.com/football/news/12040/13622130/man-utd-not-expecting-director-of-football-to-be-in-place-for-january-transfer-window-paper-talk",
-  "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T23:22:00.000Z"
- },
- {
-  "id": "9803135890226940",
-  "title": "Papers: Arsenal drop Vini Jr move",
-  "summary": "The top stories and transfer rumours from Friday’s newspapers...",
-  "link": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
-  "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T23:22:00.000Z"
- },
- {
-  "id": "a4ba731497c8c19e",
-  "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
-  "summary": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc0f/live/d072e000-f426-11f1-a177-cdd300155b36.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T23:17:37.000Z"
- },
- {
-  "id": "f6d818ac222dd46f",
-  "title": "Champions League: Dortmund come from behind to beat Inter at the death",
-  "summary": "Max Beier scores in 95th minute to secure 2-1 win Slovan Bratislava tie 40-year record for defeats Maximilian Beier scored five minutes into stoppage time as Borussia Dortmund came from a goal down to beat the Serie A champions Inter 2-1 in",
-  "link": "https://www.theguardian.com/football/2026/dec/09/champions-league-roundup-dortmund-come-from-goal-down-to-beat-inter-at-the-death",
-  "image": "https://i.guim.co.uk/img/media/ed3bea6712587449f16c0715d6713b8433ea6dd5/271_0_2708_2166/master/2708.jpg?width=140&quality=85&auto=format&fit=max&s=852adc12a7d00b852103f0d66128714b",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T23:06:36.000Z"
- },
- {
-  "id": "98b4e85eac2aa1ba",
-  "title": "Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass",
-  "summary": "Jose Mourinho revealed his Real Madrid team \"exploited Arsenal's DNA\" after the Spanish giants hammered the Gunners 4-2 in the Champions League.",
-  "link": "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-mourinho-arsenal_7429301.jpg?20261209231726",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T23:02:00.000Z"
- },
- {
-  "id": "767ac29337c993ae",
-  "title": "'You cannot handle the heat' - Hearn & White clash",
-  "summary": "Eddie Hearn and Dana White finally come face-to-face over a video call as their increasingly personal rivalry takes another twist during Tyson Fury and Anthony Joshua's fight week.",
-  "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5f9/live/efd14970-f41f-11f1-b8bd-d3908260e3b1.jpg",
-  "source": "BBC Sport",
-  "category": "Boxing",
-  "date": "2026-12-09T23:00:53.000Z"
- },
- {
-  "id": "bea61e0991eaf2f0",
-  "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-  "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plu",
-  "link": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f54/live/a4976550-f412-11f1-a177-cdd300155b36.png",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T22:40:46.000Z"
- },
- {
-  "id": "9662f8957ec02440",
-  "title": "Liverpool stunned as Porto fight back to win at Anfield",
-  "summary": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eba7/live/eae553d0-f41e-11f1-a11e-7d1d67700488.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T22:26:09.000Z"
- },
- {
-  "id": "c359ff9c294b29ba",
-  "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
-  "summary": "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848c/live/d81af3f0-f41d-11f1-a11e-7d1d67700488.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T22:21:31.000Z"
- },
- {
-  "id": "e699b712f3169746",
-  "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-  "summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T22:17:22.000Z"
- },
- {
-  "id": "f4261e04a9e34148",
-  "title": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
-  "summary": "A slice of luck paved the way for Porto to create a slice of history against Liverpool. After 25 previous visits to England without a win, the jubilant Portuguese champions can claim it was long overdue. Two late goals, the first courtesy o",
-  "link": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
-  "image": "https://i.guim.co.uk/img/media/3491e8541cb9bdc5044634b853f8b69dae8df15c/0_0_2133_1706/master/2133.jpg?width=140&quality=85&auto=format&fit=max&s=39d35f27d1934ae54a34263a3356b1bf",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T22:07:44.000Z"
- },
- {
-  "id": "b997561bfac75ebf",
-  "title": "Arsenal handed Champions League lesson by rampant Real Madrid",
-  "summary": "Arsenal were given a Champions League reality check by Real Madrid as Jose Mourinho's side produced a rampant first-half performance to win 4-2 at the Emirates Stadium.",
-  "link": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-kylian-mbappe-arsenal_7429238.jpg?20261209215429",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T22:00:00.000Z"
- },
- {
-  "id": "148416384a32615c",
-  "title": "Liverpool stunned at Anfield as Porto complete late comeback win",
-  "summary": "Liverpool suffered a late collapse as they were beaten 2-1 by Porto at Anfield despite leading the game with little over 10 minutes to go.",
-  "link": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T22:00:00.000Z"
- },
- {
-  "id": "957ca5dce3706486",
-  "title": "Barcelona strike late to beat Manchester City",
-  "summary": "Raphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins from six in the league phase of the Champions League.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af82/live/b8163970-f355-11f1-99b6-a35a62fa4264.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T21:59:38.000Z"
- },
- {
-  "id": "9fbf0dc55fe31b56",
-  "title": "Villa fall short of impressive win as PSG snatch late draw",
-  "summary": "Aston Villa fall just short of a memorable win as Paris St-Germain score an 88th minute equaliser to snatch a 1-1 draw at Villa Park to maintain their unbeaten record in the league phase of the Champions League.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a77a/live/39b0e4e0-f355-11f1-a094-5fdc692f3e33.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T21:59:35.000Z"
- },
- {
-  "id": "b94bbc33075c5313",
-  "title": "Man Utd hang on for stuttering draw against Leipzig",
-  "summary": "Manchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ad6/live/298c1f00-f353-11f1-a094-5fdc692f3e33.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T21:59:33.000Z"
- },
- {
-  "id": "ac5880b031e4613d",
-  "title": "Bai becomes first woman in snooker history to defeat world No 1 with win vs Wu",
-  "summary": "China's Bai Yulu made snooker history by becoming the first woman to defeat a reigning world champion or world No 1 at a ranking event, beating fellow Chinese player Wu Yize at the 2026 Snooker Shoot Out.",
-  "link": "https://www.skysports.com/snooker/news/12040/13622089/bai-yulu-makes-snooker-history-as-first-woman-to-beat-world-no-1-or-reigning-world-champion",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bai-yulu-snooker_7429217.png?20261209213819",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T21:18:00.000Z"
- },
- {
-  "id": "26b38cf09821a69b",
-  "title": "Liverpool v Porto: Champions League – live",
-  "summary": "⚽ Minute-by-minute updates from 8pm GMT kick-off ⚽ Arsenal v Real Madrid: follow live with Scott Murray ⚽ Live scores | League phase table | Email Niall Andoni Iraola gives his pre-game thoughts: “We need to freshen up the team, Porto are h",
-  "link": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
-  "image": "https://i.guim.co.uk/img/media/cc1e1a7eda8a6a818d2b00cb8693845ac9e88377/0_0_4697_3758/master/4697.jpg?width=140&quality=85&auto=format&fit=max&s=90cf8cd1072a90d5dde6f9e1425fdd3c",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T21:13:58.000Z"
- },
- {
-  "id": "0e794b07d422acc5",
-  "title": "Arsenal v Real Madrid: Champions League – live",
-  "summary": "⚽ Minute-by-minute updates from the 8pm GMT kick-off ⚽ Declan Rice signs new bumper Arsenal contract to 2031 ⚽ Live scores | League phase table | Email Scott A goal after 87 seconds! Diomande advances down the left, reaches the byline and c",
-  "link": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
-  "image": "https://i.guim.co.uk/img/media/619cacc04e67df57deaad52128730bbe5de6564d/366_0_3148_2518/master/3148.jpg?width=140&quality=85&auto=format&fit=max&s=e05b85aae58e6d4da6805d88a12997b7",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T21:13:42.000Z"
- },
- {
-  "id": "0fd23e3b65bafdd5",
-  "title": "Sunderland latest: Sadiki injury adds to Le Bris' woes",
-  "summary": "",
-  "link": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-  "image": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T19:50:00.000Z"
- },
- {
-  "id": "184ad1f9e613364e",
-  "title": "Southampton take the lead against Burnley LIVE!",
-  "summary": "",
-  "link": "https://www.skysports.com/football/southampton-vs-burnley/live/560737",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-southampton-burnley_7429182.jpg?20261209203913",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T19:30:00.000Z"
- },
- {
-  "id": "eee2b6b566a81ce6",
-  "title": "Southampton 1-1 Burnley highlights",
-  "summary": "",
-  "link": "https://www.skysports.com/football/live-blog/12040/13621895/southampton-vs-burnley-live-championship-match-updates-score-stream-and-free-highlights",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-southampton-burnley_7429182.jpg?20261209203913",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T19:30:00.000Z"
- },
- {
-  "id": "b6689d6f0d3d7400",
-  "title": "Sherrock: I'd have been silly not to have played on Beat Luke Littler",
-  "summary": "Fallon Sherrock says she would have been \"silly\" not to have played on Netflix's Beat Luke Littler show, and claims she \"didn't break any rules\".",
-  "link": "https://www.skysports.com/darts/news/12040/13621842/fallon-sherrock-says-she-would-have-been-silly-not-to-have-played-on-netflixs-beat-luke-littler-show",
-  "image": "https://e2.365dm.com/23/12/1920x1080/skysports-fallon-sherrock-world-darts-championship_6396480.jpg?20231217221930",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T19:13:00.000Z"
- },
- {
-  "id": "180fa524e3b3d890",
-  "title": "'A lot of gaming going on' - Villeneuve sees Hamilton advantage over Leclerc",
-  "summary": "Jacques Villeneuve believes Charles Leclerc has been outmanoeuvred by a resurgent Lewis Hamilton at Ferrari, as the 1997 world champion reflected on the Scuderia's season and their prospects of a stronger 2027.",
-  "link": "https://www.skysports.com/f1/news/12040/13621861/lewis-hamilton-charles-leclercs-rivalry-at-ferrari-discussed-by-jacques-villeneuve-in-verdict-on-teams-2026-season",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-charles_7428957.jpg?20261209163025",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T18:21:00.000Z"
- },
- {
-  "id": "3ca634783c59c8fc",
-  "title": "Real Madrid inches from a FIFTH against Arsenal LIVE!",
-  "summary": "",
-  "link": "https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-kylian-mbappe-jude-bellingham_7429171.jpg?20261209202709",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T18:00:00.000Z"
- },
- {
-  "id": "22776f89c26bfa4e",
-  "title": "Fury and Joshua clash in fiery war of words ahead of blockbuster showdown",
-  "summary": "Tyson Fury and Anthony Joshua's final press conference erupted into bitter exchanges ahead of their Principality Stadium showdown.",
-  "link": "https://www.skysports.com/boxing/news/12040/13621925/tyson-fury-vs-anthony-joshua-press-conference-erupts-after-coin-toss-to-decide-ringwalks-for-heavyweight-super-fight",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-anthony-joshua-tyson-fury_7429001.jpg?20261209170836",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T18:00:00.000Z"
- },
- {
-  "id": "ec8b401aab547c0e",
-  "title": "Best bits from Fury-AJ's EXPLOSIVE press conference!",
-  "summary": "The best bits of the Tyson Fury vs. Anthony Joshua press conference.",
-  "link": "https://www.skysports.com/watch/video/13622023/the-best-bits-from-fury-joshuas-explosive-press-conference",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-best-bits_7429045.jpg?20261209175921",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T17:48:00.000Z"
- },
- {
-  "id": "4e9533a453510bb5",
-  "title": "Kouame saves EIGHT match points to defeat Basile in Next Gen Finals!",
-  "summary": "Watch Moise Kouame save EIGHT match points to defeat Pierluigi Basile in the opening match of the Next Gen ATP Finals.",
-  "link": "https://www.skysports.com/watch/video/13622022/moise-kouame-saves-eight-match-points-to-defeat-pierluigi-basile",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tennis-next-gen-moise-kouame_7429093.jpg?20261209183022",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T17:46:00.000Z"
- },
- {
-  "id": "dcf80e547aa91ead",
-  "title": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
-  "summary": "Belgian set for an extended period of medical leave Ryan Garry to oversee first team on interim basis The Norwich head coach, Philippe Clement, has been diagnosed with pancreatic cancer and is set for an extended period of medical leave. Cl",
-  "link": "https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
-  "image": "https://i.guim.co.uk/img/media/79138ccafde65ad60e3bec968b0034ea71160526/52_70_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=a5c0c88013499ee6dea22f8242925a7a",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T17:42:46.000Z"
- },
- {
-  "id": "081f58415fb8a302",
-  "title": "Fury-Joshua news conference descends into chaos",
-  "summary": "Tyson Fury and Anthony Joshua's final news conference descended into extraordinary scenes of disorder as the pair prepare to settle their differences in the ring on Saturday in Cardiff.",
-  "link": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6b5/live/9cae6d10-f3f5-11f1-a11e-7d1d67700488.jpg",
-  "source": "BBC Sport",
-  "category": "Boxing",
-  "date": "2026-12-09T17:41:51.000Z"
- },
- {
-  "id": "208d7edbe39220b0",
-  "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
-  "summary": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.",
-  "link": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff21/live/02c57510-f3f8-11f1-a443-271e54337b63.jpg",
-  "source": "BBC Sport",
-  "category": "Boxing",
-  "date": "2026-12-09T17:40:16.000Z"
- },
- {
-  "id": "87219933f2ffc9cc",
-  "title": "'You're a snide!' - Fury and Hearn's HEATED argument at press conference",
-  "summary": "Tyson Fury and Eddie Hearn's heated argument at press conference ahead of Anthony Joshua fight in Cardiff.",
-  "link": "https://www.skysports.com/watch/video/13622019/tyson-fury-and-eddie-hearns-heated-argument-at-press-conference-ahead-of-anthony-joshua-fight",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-fury-hearn_7428998.jpg?20261209170242",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T17:40:00.000Z"
- },
- {
-  "id": "62b587605413880b",
-  "title": "Norwich City boss Clement diagnosed with cancer",
-  "summary": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"extended period of medical leave\" from the Championship club.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8c/live/34288090-f3f6-11f1-a177-cdd300155b36.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T17:37:23.000Z"
- },
- {
-  "id": "f77999d5d3d8f13c",
-  "title": "Sussex appoint Haines as new red-ball captain",
-  "summary": "Sussex appoint opening bat Tom Haines as their new captain for County Championship matches next season.",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/c60qj2x8d5y4o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab3a/live/b50d9f00-f3f2-11f1-b8ff-c92a45682c89.jpg",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-09T17:24:40.000Z"
- },
- {
-  "id": "49f52ba4c868758f",
-  "title": "'Built for her' - Brighton unveil updated women's stadium plans",
-  "summary": "Brighton women unveil updated plans for their bespoke stadium, which is proposed to open for the 2030-31 season.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bda/live/a808dd80-f2e2-11f1-9540-23dedee026a3.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T17:10:14.000Z"
- },
- {
-  "id": "fc3d789d81ea311f",
-  "title": "Norwich head coach Clement diagnosed with pancreatic cancer",
-  "summary": "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer.",
-  "link": "https://www.skysports.com/football/news/12040/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-philippe-clement_7426874.jpg?20261207095629",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T17:10:00.000Z"
- },
- {
-  "id": "466e1ce872796191",
-  "title": "Wirtz finds breakthrough for Liverpool against Porto LIVE!",
-  "summary": "",
-  "link": "https://www.skysports.com/football/liverpool-vs-fc-porto/live/577700",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-florian-wirtz-liverpool_7429208.jpg?20261209212443",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T17:05:00.000Z"
- },
- {
-  "id": "b46bdc8462b70f67",
-  "title": "Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players",
-  "summary": "Agreement in principle reached over £56m pot for players Fifa commits to reinvest profits into the women’s game Fifa will mandate national associations competing in next summer’s Women’s World Cup to pass on a minimum of 30% of the competit",
-  "link": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players",
-  "image": "https://i.guim.co.uk/img/media/0154e44f407ada6156ea39a71d8fee95ef915cc2/234_36_1787_1430/master/1787.jpg?width=140&quality=85&auto=format&fit=max&s=e95b6240336e7f8d92d04bc3a018805c",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T17:04:40.000Z"
- },
- {
-  "id": "1a3018d92225070f",
-  "title": "Fury wins coin toss to decide ringwalk order in Joshua fight",
-  "summary": "Tyson Fury will walk out second against Anthony Joshua after he won a coin toss to decide the order of ringwalks for the all-British heavyweight clash at the Principality Stadium in Cardiff on Friday night.",
-  "link": "https://www.skysports.com/boxing/news/12040/13622003/fury-vs-joshua-tyson-fury-wins-coin-toss-to-make-second-ringwalk-for-all-british-heavyweight-clash-against-anthony-joshua",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony-joshua_7428943.jpg?20261209162242",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T17:02:00.000Z"
- },
- {
-  "id": "d4fdb4508e3af562",
-  "title": "One in five women unpaid at recent international tournaments",
-  "summary": "One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eafa/live/2bd16290-f3ec-11f1-8b6e-afff613566be.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T17:01:50.000Z"
- },
- {
-  "id": "2f7c562a704c5677",
-  "title": "England skittle opponents for 52 in warm-up for South Africa series",
-  "summary": "England made an impressive start to their tour of South Africa as they bowled out a CSA Invitation XI for just 52 before building a substantial lead on the opening day in Durban.",
-  "link": "https://www.skysports.com/cricket/news/12040/13621975/england-make-strong-start-to-south-africa-tour-as-csa-invitation-xi-bowled-out-for-52-with-gus-atkinson-starring",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gus-atkinson-england_7428990.jpg?20261209165801",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T17:00:00.000Z"
- },
- {
-  "id": "13234b84203a953b",
-  "title": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
-  "summary": "Former Liverpool managing director Christian Purslow believes the Glazer family will want to sell Manchester United in 2027 after takeover speculation from Saudi Arabia caused the club's share price to increase.",
-  "link": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
-  "image": "https://e1.365dm.com/25/06/1920x1080/skysports-omar-berrada-avram-glazer_6944165.jpg?20250617102937",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T16:50:00.000Z"
- },
- {
-  "id": "a0109720938ee224",
-  "title": "Fury wins coin toss during INTENSE three-minute face-off with AJ!",
-  "summary": "Tyson Fury wins coin toss to walk second during an INTENSE three-minute face-off with Anthony Joshua!",
-  "link": "https://www.skysports.com/watch/video/13621987/tyson-fury-wins-coin-toss-during-intense-three-minute-face-off-with-anthony-joshua",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-coin-toss-fury-aj_7428969.jpg?20261209163647",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T16:30:00.000Z"
- },
- {
-  "id": "88b4f3344e149f63",
-  "title": "'Beauty' of rugby motivated Todaro during rehab",
-  "summary": "Northampton Saints and Italy wing Edoardo Todaro says the \"beauty\" of playing rugby inspired him during his recovery from a serious knee injury.",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63rg203rer3o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c294/live/cfa55570-f3e7-11f1-bdba-ebb1423ae681.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-09T16:15:29.000Z"
- },
- {
-  "id": "8a32b77ba47f70fe",
-  "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
-  "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
-  "link": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T16:03:21.000Z"
- },
- {
-  "id": "3ffabd89fc5197a1",
-  "title": "Alessia Russo receives MBE alongside Lionesses",
-  "summary": "Maidstone-born Alessia Russo is made an MBE for her services to football.",
-  "link": "https://www.bbc.co.uk/news/articles/c60742y4ye4ro?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc7/live/546e2bd0-f3e6-11f1-bdba-ebb1423ae681.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T16:02:04.000Z"
- },
- {
-  "id": "cf060e2a80dca3dc",
-  "title": "Bowlers shine but familiar errors hurt England in warm-up",
-  "summary": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f54/live/f046e5e0-f3e3-11f1-8195-9b194497d3ab.jpg",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-09T15:43:00.000Z"
- },
- {
-  "id": "f2c1100a112b22b2",
-  "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-  "summary": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minut",
-  "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-  "image": "https://i.guim.co.uk/img/media/db864bc912b4e4885e3c8ea9315f661a718482d3/87_0_3086_2469/master/3086.jpg?width=140&quality=85&auto=format&fit=max&s=eb341f1562a12dfad1adc3f527b1eac4",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T15:15:20.000Z"
- },
- {
-  "id": "28e548dd04f782d2",
-  "title": "Widow of Jota pays tribute at Anfield",
-  "summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother André Silva.",
-  "link": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a39/live/81c50ca0-f3de-11f1-b3ea-7d6e4c523b25.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T14:34:52.000Z"
- },
- {
-  "id": "955623871cb68613",
-  "title": "Palace latest: Frank positive Eagles are moving in right direction",
-  "summary": "",
-  "link": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-  "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T14:30:00.000Z"
- },
- {
-  "id": "a528433e7497b979",
-  "title": "Quins back row Driscoll agrees new deal",
-  "summary": "Harlequins back-row forward Seb Driscoll agrees a new contract with the Prem club.",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq2d92yrnlpyo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e17a/live/4b87c2f0-f3d8-11f1-b3ea-7d6e4c523b25.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-09T14:09:51.000Z"
- },
- {
-  "id": "606f31f93052c874",
-  "title": "What was said? The key lines from Fury and Joshua fiery war of words",
-  "summary": "",
-  "link": "https://www.skysports.com/boxing/live-blog/12040/13621857/tyson-fury-vs-anthony-joshua-press-conference-live-updates-ahead-of-all-british-heavyweight-clash-at-principality-stadium-in-cardiff",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony-joshua_7429010.jpg?20261209171356",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-09T14:00:00.000Z"
- },
- {
-  "id": "e35f365e442092b3",
-  "title": "Concern or defiance? Man City fans' verdict on the club they love",
-  "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T13:36:11.000Z"
- },
- {
-  "id": "e7b6ab358db40c4e",
-  "title": "Aussie star Caslick '100% open' to Red Roses switch",
-  "summary": "Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the year, says she would be interested in switching allegiance from Australia",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f014/live/a9da3050-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-09T13:18:52.000Z"
- },
- {
-  "id": "36e34c251fcf927b",
-  "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
-  "summary": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/809f/live/23a6ee20-f3c7-11f1-b69c-7967aa6eaa8e.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T13:17:52.000Z"
- },
- {
-  "id": "a332d4f144d77aab",
-  "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
-  "summary": "Former Spurs and Manchester United midfielder retires ‘It’s my own decision. No doctor has told me to stop’ Christian Eriksen, the former Tottenham and Manchester United midfielder, has announced his retirement from football at the age of 3",
-  "link": "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
-  "image": "https://i.guim.co.uk/img/media/0c08b0e7a97502d978002b2017fe6b19116edd06/532_0_4553_3643/master/4553.jpg?width=140&quality=85&auto=format&fit=max&s=059ad268133dc0e42112335122305c9a",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T12:38:52.000Z"
- },
- {
-  "id": "f8c94766429b56b1",
-  "title": "Eriksen retires months after second collapse on pitch",
-  "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T12:31:18.000Z"
- },
- {
-  "id": "246b8f8dad6f54b8",
-  "title": "The tale of an Ireland legend, Christian Dior & style icon McCloskey",
-  "summary": "Ireland centre Stuart McCloskey tells BBC Sport NI about going from the rugby pitch to the catwalk, as well as his return for Ulster.",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwr5gp2leyq5o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e05a/live/adb625b0-f343-11f1-85b3-b3e77eab7443.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-09T12:03:14.000Z"
- },
- {
-  "id": "e45782c6a99e067c",
-  "title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
-  "summary": "Manchester United defender says ‘you can’t expect miracles’ ‘You can feel and see some things that we are improving’ Matthijs de Ligt has praised Mauricio Pochettino’s impact at Manchester United but he admits patience is required because t",
-  "link": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
-  "image": "https://i.guim.co.uk/img/media/5f472f8f93493a38d583f3dc03e5c2b9e820a470/588_70_3651_2921/master/3651.jpg?width=140&quality=85&auto=format&fit=max&s=a8980c4bfb59aeeaf3d44083fd83b2ea",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T12:00:38.000Z"
- },
- {
-  "id": "687af0f32e8738e1",
-  "title": "‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup",
-  "summary": "Former players reflect on the 40th anniversary of a strange and anarchic mid-season meeting in the Middle East It was deemed worthy of the Liverpool Echo’s front-page splash. “Red stars in mid-air drama” boomed the headline on 10 December 1",
-  "link": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
-  "image": "https://i.guim.co.uk/img/media/34abff27ac0d072f020d5669a6efcb0e2351b49b/0_31_1326_1061/master/1326.jpg?width=140&quality=85&auto=format&fit=max&s=f3fbaeb87d3e817e5f12d6b19905b0c5",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-09T12:00:38.000Z"
- },
- {
-  "id": "3851c9f5d61b3ca2",
-  "title": "Exeter boss hopes Champions Cup can kickstart season",
-  "summary": "Exeter boss Rob Baxter hopes a good Champions Cup performance against Connacht on Sunday can kickstart his side's season.",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6702vdp7z71o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c92/live/bb168910-f3c1-11f1-aa6d-cfaee771ca81.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-09T11:29:31.000Z"
- },
- {
-  "id": "3c5874733e019707",
-  "title": "Springboks assistant coach banned like Erasmus",
-  "summary": "South Africa assistant Mzwandile Stick has joined his head coach Rassie Erasmus in being banned from upcoming Springboks matches.",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr4gn48g8qywo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ff2/live/07b00590-f3c1-11f1-a094-5fdc692f3e33.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-09T11:22:56.000Z"
- },
- {
-  "id": "64fdb539f17c269e",
-  "title": "Derbyshire sign South Africa batsman Esterhuizen",
-  "summary": "Derbyshire sign South Africa batsman Connor Esterhuizen on a deal covering most of the 2027 season.",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bafb/live/03339770-f3bc-11f1-b002-47edb454bc46.jpg",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-09T10:54:57.000Z"
- },
- {
-  "id": "8b0a61c4d64ac024",
-  "title": "Boos for Australia captain Cummins on Test return",
-  "summary": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d321/live/ace65980-f3ba-11f1-99a1-253766e7ad8b.jpg",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-09T10:38:24.000Z"
- },
- {
-  "id": "683e05f1b22d082c",
-  "title": "Raducanu set for Grand Slam return in Australia",
-  "summary": "Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.",
-  "link": "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c436/live/467d7610-f3ba-11f1-b002-47edb454bc46.jpg",
-  "source": "BBC Sport",
-  "category": "Tennis",
-  "date": "2026-12-09T10:36:09.000Z"
- },
- {
-  "id": "d7dc3c4193aadd95",
-  "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-  "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d109/live/94eefd30-f3d5-11f1-a177-cdd300155b36.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-09T10:24:41.000Z"
- },
- {
-  "id": "cd84d44ff3244eac",
-  "title": "Jersey suffer Uganda loss in World Cup qualifier",
-  "summary": "Jersey are beaten by 32 runs by Uganda in their latest ICC Cricket World Cup Qualifier Play-off match.",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/a6b56820-f3b6-11f1-a20d-45780e565f8f.jpg",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-09T10:16:24.000Z"
  }
 ]
