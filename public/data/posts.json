@@ -1,5 +1,35 @@
 [
  {
+  "id": "fa84cabbcaa0f749",
+  "title": "Who am I? Plus today's other quizzes",
+  "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-19T06:30:52.000Z"
+ },
+ {
+  "id": "f12eb30bba74b180",
+  "title": "The people in football with a mission to save lives",
+  "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-19T06:18:18.000Z"
+ },
+ {
+  "id": "a1e2eea379ae1841",
+  "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+  "summary": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,62",
+  "link": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+  "image": "https://i.guim.co.uk/img/media/87a7022d4736d7c9b93dcd04812fcad923497bae/216_0_2272_1817/master/2272.jpg?width=140&quality=85&auto=format&fit=max&s=9d86e9602b882e89847f492316c81db4",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-19T04:21:53.000Z"
+ },
+ {
   "id": "6cd3e038e7080ad6",
   "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
   "summary": "How young defenders and wide areas will define MLS Cup In Vancouver, history honored – and hopefully continued Kick off is 9pm ET/2am GMT at BC Place | Mail Beau 30 - GK Matt Turner (USA) - Revs starter in the late 2010s and early 2020s wen",
@@ -1968,35 +1998,5 @@
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-17T12:00:00.000Z"
- },
- {
-  "id": "6f742cd4c21a2350",
-  "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
-  "summary": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
-  "link": "https://www.skysports.com/football/news/12040/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-17T12:00:00.000Z"
- },
- {
-  "id": "ff7946d3dcbe68c4",
-  "title": "Ferrari want 'confident humility' from new team boss",
-  "summary": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
-  "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
-  "source": "BBC Sport",
-  "category": "Formula 1",
-  "date": "2026-12-17T11:55:07.000Z"
- },
- {
-  "id": "45fdf60bbcbf1f0c",
-  "title": "The Football Daily Christmas Awards 2026",
-  "summary": "Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in our old guise, we would bang on about becoming so",
-  "link": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
-  "image": "https://i.guim.co.uk/img/media/39fdccfd5b09d7585e84c1f0afa64390962124d3/0_0_6210_4968/master/6210.jpg?width=140&quality=85&auto=format&fit=max&s=e2d7839fee270de2c24ceed862d73eb0",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-17T11:30:40.000Z"
  }
 ]
