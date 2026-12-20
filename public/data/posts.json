@@ -1,5 +1,455 @@
 [
  {
+  "id": "aa51246f71017e56",
+  "title": "Match of the Day",
+  "summary": "Four games, including second-bottom Manchester United’s trip to league leaders Arsenal.",
+  "link": "https://www.bbc.co.uk/iplayer/episode/m0035xqv?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyq67.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T23:05:15.000Z"
+ },
+ {
+  "id": "a18addb38213513e",
+  "title": "Ipswich sack manager O'Neil after just six months",
+  "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T22:54:58.000Z"
+ },
+ {
+  "id": "28de92b3d20e5e38",
+  "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
+  "summary": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
+  "link": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:50:08.000Z"
+ },
+ {
+  "id": "6119b1bceac5f8be",
+  "title": "VAR review: Man United fortunate to get penalty decision",
+  "summary": "null",
+  "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:50:08.000Z"
+ },
+ {
+  "id": "aa0da559d39c5fb8",
+  "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+  "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T22:48:41.000Z"
+ },
+ {
+  "id": "0cded7b101580a57",
+  "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+  "summary": "Chelsea not ready to end winger’s troubled loan spell Emery expected to keep leaving Argentinian out of squad Chelsea have no plans to help Alejandro Garnacho out of his Aston Villa misery during the mid-season transfer window, with Xabi Al",
+  "link": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+  "image": "https://i.guim.co.uk/img/media/6aedff1e5bab4e3fdc05ec5a5ed13780f7ca60e1/219_0_4169_3335/master/4169.jpg?width=140&quality=85&auto=format&fit=max&s=655b55b146e3ff7163a30fa719311f33",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-20T22:30:17.000Z"
+ },
+ {
+  "id": "95b736e2348e12b8",
+  "title": "🎅 Rating soccer's ugliest Christmas sweaters",
+  "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+  "link": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:15.000Z"
+ },
+ {
+  "id": "a1e544a85a1814be",
+  "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+  "summary": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
+  "link": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:14.000Z"
+ },
+ {
+  "id": "61b7511910915e99",
+  "title": "Pochettino: Bottom three a 'disaster' but Man United will survive",
+  "summary": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
+  "link": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:14.000Z"
+ },
+ {
+  "id": "3d188669dbeb989e",
+  "title": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
+  "summary": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
+  "link": "https://www.espn.com/soccer/report/_/gameId/401882763",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:14.000Z"
+ },
+ {
+  "id": "e41935b159655ec2",
+  "title": "Cristiano Ronaldo fails to edge closer to 1,000 goals, but notches crucial assist",
+  "summary": "Cristiano Ronaldo failed to add to his goal tally as he approaches number 1,000 for his career, but he still notched an assist in Al Nassr's 2-0 victory over Al Kholood.",
+  "link": "https://www.espn.com/soccer/story/_/id/50839529/cristiano-ronaldo-goals-assist-al-nassr-1000",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:14.000Z"
+ },
+ {
+  "id": "5253a38d90c69534",
+  "title": "Sundowns' Arthur has emergency surgery after head injury in training",
+  "summary": "Mamelodi Sundowns have confirmed striker Arthur Sales was hospitalised with a serious head injury following a collision in Saturday training, leading to the postponement of Sunday's South African Premiership clash with Stellenbosch FC.",
+  "link": "https://www.espn.com/espn/story/_/id/50837365/mamelodi-sundowns-arthur-sales-undergoes-emergency-surgery-head-injury-training",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:14.000Z"
+ },
+ {
+  "id": "8841ad85dfeb39cd",
+  "title": "O'Neil sacked by Ipswich as fear of Premier League relegation hots up",
+  "summary": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.",
+  "link": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:14.000Z"
+ },
+ {
+  "id": "bf62591af4ec01cc",
+  "title": "Wrexham send visiting co-owner Reynolds home with 'important win'",
+  "summary": "Wrexham manager Phil Parkinson said he was delighted that his team were able to give owner Ryan Reynolds the Christmas present of an \"important\" victory.",
+  "link": "https://www.espn.com/soccer/story/_/id/50828782/wrexham-ryan-reynolds-owner-qpr-championship-phil-parkinson",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:14.000Z"
+ },
+ {
+  "id": "9556922dfe8bac74",
+  "title": "U.S. star Pulisic scores 50th goal for Milan in draw with Como",
+  "summary": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
+  "link": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T22:29:14.000Z"
+ },
+ {
+  "id": "a5021b5a5411dcfe",
+  "title": "Woods to make next appearance in TGL season opener",
+  "summary": "Tiger Woods has been named in Jupiter Links GC's starting lineup for their TGL season-opener against Los Angeles Golf Club on Sunday, December 27, live on Sky Sports Golf.",
+  "link": "https://www.skysports.com/golf/news/12040/13626328/tiger-woods-set-to-make-next-appearance-in-tgl-season-opener-for-jupiter-links-after-pga-tour-comeback",
+  "image": "https://e1.365dm.com/26/03/1920x1080/skysports-tiger-woods-golf_7202351.jpg?20260325053636",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T22:17:00.000Z"
+ },
+ {
+  "id": "ca2690a9aa2c024c",
+  "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+  "summary": "Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned This was a strange game between two strange teams. Then again, we are now at the midwinter point of a genuinely strange",
+  "link": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+  "image": "https://i.guim.co.uk/img/media/e70da7012c4fad22ba2aa633ce943a89c0f654bc/418_0_3257_2605/master/3257.jpg?width=140&quality=85&auto=format&fit=max&s=ebdc1eb2a6354b8f61a12775a2b285bd",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-20T22:10:03.000Z"
+ },
+ {
+  "id": "1c76b449de5c929c",
+  "title": "👀 Marks' trade season preview: Players, picks, deals to watch",
+  "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
+  "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "c20486062e3fe84e",
+  "title": "Source: 76ers' Embiid (ankle) to be reevaluated in one week",
+  "summary": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
+  "link": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "5cb3eccfb08c044a",
+  "title": "Magic's Bitadze out for season with ruptured pectoral tendon",
+  "summary": "Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday.",
+  "link": "https://www.espn.com/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "bacd43089f730d1f",
+  "title": "Grizzlies rookie Boozer on verge of return from ankle injury",
+  "summary": "Grizzlies rookie Cameron Boozer appears to be on the verge of returning from a right ankle sprain that has kept him out since Nov. 21.",
+  "link": "https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "5ef4705ee1acc0ab",
+  "title": "In final outing as teenager, Flagg pours in 48 points in Mavericks victory",
+  "summary": "Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks in helping the Mavericks to a 128-107 victory over the Bulls.",
+  "link": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "21dba9bb6d4eebb6",
+  "title": "Short-handed Lakers stay 'connected,' close road trip with victory in Denver",
+  "summary": "Down two starters including MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Lakers outlasted the Nuggets 114-106, with coach JJ Redick calling his team \"a very connected group.\"",
+  "link": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "b69b3c5c6b84137a",
+  "title": "NBA to strip Bucks of two first-round picks over Trent deal",
+  "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr. and is stripping them of two first-round picks.",
+  "link": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "5ab0d7396860306d",
+  "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
+  "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
+  "link": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "69bb8fb3a151591d",
+  "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
+  "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
+  "link": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T22:04:57.000Z"
+ },
+ {
+  "id": "eb76b79cd4f457c3",
+  "title": "Dominant Littler brushes aside Sevada in second gear",
+  "summary": "Highlights of the World Darts Championship second round match between Luke Littler and Adam Sevada.",
+  "link": "https://www.skysports.com/watch/video/13626324/luke-littler-vs-adam-sevada-world-darts-championship-highlights",
+  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-littler-highlights_7438951.jpg?20261220221310",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T22:02:00.000Z"
+ },
+ {
+  "id": "7d3882bb5fad55b6",
+  "title": "'The walk-on was GUFF!' Littler admits he got 'cocky' in Sevada win",
+  "summary": "Luke Littler reflected on wearing a Jamie O'Hara mask for his walk-on and said he lost a bit of focus in his 3-0 victory over Adam Sevada.",
+  "link": "https://www.skysports.com/watch/video/13626322/the-walk-on-was-guff-luke-littler-admits-he-got-cocky-in-adam-sevada-win",
+  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-littler-reaction_7438938.jpg?20261220220133",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T21:57:00.000Z"
+ },
+ {
+  "id": "57fe192baa760f5b",
+  "title": "Bundesliga",
+  "summary": "Watch highlights from matchday fourteen in the German Bundesliga.",
+  "link": "https://www.bbc.co.uk/iplayer/episode/l0059717?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pt69w6.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T21:54:15.000Z"
+ },
+ {
+  "id": "dae7d91b311fe91e",
+  "title": "Greaves delivers epic comeback as Littler breezes through at Ally Pally",
+  "summary": "Beau Greaves produced an extraordinary comeback to reach the third round of the World Darts Championship, as Luke Littler breezed through at the Alexandra Palace.",
+  "link": "https://www.skysports.com/darts/news/12040/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace",
+  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-beau-greaves-world-darts-championship_7438873.jpg?20261220204626",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T21:50:00.000Z"
+ },
+ {
+  "id": "b63c20cf5d0c668a",
+  "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
+  "summary": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for tests on a neck injury sustained during the second half of Everton’s 5-1 defeat at Manchester ",
+  "link": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
+  "image": "https://i.guim.co.uk/img/media/4676574e32bd47f56d08ad89b4b7c882f3e257a6/646_0_6456_5165/master/6456.jpg?width=140&quality=85&auto=format&fit=max&s=3c727939618906308833ed929e809fb1",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-20T21:38:38.000Z"
+ },
+ {
+  "id": "6bb9e2914fee8e64",
+  "title": "Greaves produces incredible comeback to make history in Ally Pally classic",
+  "summary": "Highlights of the World Darts Championship second round match between Beau Greaves and Gabriel Clemens.",
+  "link": "https://www.skysports.com/watch/video/13626313/beau-greaves-vs-gabriel-clemens-world-darts-championship-highlights",
+  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-beau-greaves-gabriel_7438920.jpg?20261220214253",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T21:35:00.000Z"
+ },
+ {
+  "id": "67358e0093166746",
+  "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+  "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T21:30:14.000Z"
+ },
+ {
+  "id": "5b5fa777391ce2ab",
+  "title": "NFL round-up: Panthers shock Burrow's Bengals to win division",
+  "summary": "",
+  "link": "https://www.skysports.com/nfl/live-blog/12040/13626227/nfl-2026-results-and-highlights-carolina-panthers-stun-cincinnati-bengals-to-win-nfc-south-as-jacksonville-jaguars-clinch-afc-east-division",
+  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tetairoa-mcmillan_7438872.jpg?20261220204539",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T21:30:00.000Z"
+ },
+ {
+  "id": "a8fe180bae860fd9",
+  "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+  "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T21:04:39.000Z"
+ },
+ {
+  "id": "89be0a14c98a3e66",
+  "title": "Forest withstand nervy finish to earn win over Everton",
+  "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
+  "link": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/781c/live/e6dff350-fc91-11f1-b462-6bbda1ac84cb.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T20:30:09.000Z"
+ },
+ {
+  "id": "66d9be29370bd630",
+  "title": "Ipswich latest: Three candidates in running for manager's job",
+  "summary": "",
+  "link": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+  "image": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T20:09:00.000Z"
+ },
+ {
+  "id": "1cdfbc41b751fb05",
+  "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+  "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+  "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T20:03:21.000Z"
+ },
+ {
+  "id": "eb5a94fe127d62d2",
+  "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+  "summary": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+  "link": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d967/live/91664720-fc92-11f1-857b-116d6e26972c.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T20:03:18.000Z"
+ },
+ {
+  "id": "f51d269d1b7dab09",
+  "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
+  "summary": "Ipswich without a win in 10 matches Garcia, Pereira and Corberán among contenders Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 game",
+  "link": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
+  "image": "https://i.guim.co.uk/img/media/7a95b05b30e3f288a119f9232c5599296d270faa/316_0_1813_1451/master/1813.jpg?width=140&quality=85&auto=format&fit=max&s=dfd31877220c861bdd990514a9ea9b09",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-20T20:03:00.000Z"
+ },
+ {
+  "id": "fb791375728b9df5",
+  "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+  "summary": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town.",
+  "link": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b58/live/10437a10-fcaf-11f1-b462-6bbda1ac84cb.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-20T20:02:26.000Z"
+ },
+ {
+  "id": "f4c55900d8d17988",
+  "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
+  "summary": "Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat.",
+  "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
+  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-diego-gomez-brighton_7438324.jpg?20261220144447",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T19:55:00.000Z"
+ },
+ {
+  "id": "9a997a7827b986df",
+  "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
+  "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr. and the Bucks.",
+  "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T19:49:05.000Z"
+ },
+ {
+  "id": "545d84f3d4eddd12",
+  "title": "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
+  "summary": "Mauricio Pochettino has said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
+  "link": "https://www.skysports.com/football/news/12040/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
+  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7438717.jpg?20261220183649",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-20T19:49:00.000Z"
+ },
+ {
+  "id": "321ba914161a728d",
+  "title": "Cody Gakpo shows he is indispensable to Liverpool as they beat Tottenham",
+  "summary": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs.",
+  "link": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T19:21:53.000Z"
+ },
+ {
   "id": "c984b0014f25757a",
   "title": "Arsenal 3-2 Manchester United: Premier League – live",
   "summary": "⚽ Premier League updates from the 4.30pm GMT kick-off ⚽ Live scores | Latest table | Follow on TikTok | Mail Scott Let’s illustrate that in another way. This is surreal, bordering on psychedelic. So this will be the 44th time the leaders of",
@@ -14,7 +464,7 @@
   "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
   "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
   "link": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aae/live/3cccf690-fc98-11f1-8610-e764a7a3660d.jpg",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/450a/live/9aebd100-fcb2-11f1-83aa-1be806eb3ef7.jpg",
   "source": "BBC Sport",
   "category": "Football",
   "date": "2026-12-20T19:13:16.000Z"
@@ -24,10 +474,20 @@
   "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
   "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
   "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f37/live/ff22b940-fcb2-11f1-83aa-1be806eb3ef7.jpg",
   "source": "BBC Sport",
   "category": "Football",
   "date": "2026-12-20T18:53:52.000Z"
+ },
+ {
+  "id": "9ec616ae7bf1c0f5",
+  "title": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
+  "summary": "Manchester United will be bottom of the table on Christmas Day and history shows that only four teams during the Premier League era have avoided relegation from this desperate position. Yet anybody who watched their second-half performance ",
+  "link": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
+  "image": "https://i.guim.co.uk/img/media/ba77b225da521223e48d0a793569ed92e8e615a9/72_145_4818_3855/master/4818.jpg?width=140&quality=85&auto=format&fit=max&s=1e0a32cd692bf8cea0ef6061da15f811",
+  "source": "The Guardian",
+  "category": "Football",
+  "date": "2026-12-20T18:46:41.000Z"
  },
  {
   "id": "955623871cb68613",
@@ -170,16 +630,6 @@
   "date": "2026-12-20T17:47:00.000Z"
  },
  {
-  "id": "b63c20cf5d0c668a",
-  "title": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
-  "summary": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for further tests on a neck injury sustained during the second half of Everton’s 5-1 defeat at Man",
-  "link": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
-  "image": "https://i.guim.co.uk/img/media/4676574e32bd47f56d08ad89b4b7c882f3e257a6/646_0_6456_5165/master/6456.jpg?width=140&quality=85&auto=format&fit=max&s=3c727939618906308833ed929e809fb1",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-20T17:21:13.000Z"
- },
- {
   "id": "5ba30eae08ca91cc",
   "title": "Test Match Special Podcast",
   "summary": "Joe Root looks back on an emotional week which finishes with a huge win over South Africa",
@@ -262,7 +712,7 @@
  {
   "id": "26f3e78cdc4a9703",
   "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
-  "summary": "For David Moyes, his 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended a poor run to six league matches without a win and late on he could only drag his fingers down his face when, i",
+  "summary": "For David Moyes, a 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended an alarming run to six league matches without a win and Everton’s manager could only drag his fingers down his ch",
   "link": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
   "image": "https://i.guim.co.uk/img/media/62304a46ad355ac06288f59744750ade7113d161/406_111_2807_2245/master/2807.jpg?width=140&quality=85&auto=format&fit=max&s=f8881ca71bceecd257ea61b7e62ca1cd",
   "source": "The Guardian",
@@ -285,16 +735,6 @@
   "summary": "Kevin Danso headed in a last-gasp equaliser for Sunderland as Crystal Palace failed to hold on to another 2-0 lead.",
   "link": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603",
   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-kevin-danso-sunderland_7438483.jpg?20261220160218",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-20T16:00:00.000Z"
- },
- {
-  "id": "f4c55900d8d17988",
-  "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
-  "summary": "Brighton increased the pressure on Ipswich manager Gary O'Neil with a comprehensive 4-0 victory at the Amex Stadium.",
-  "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-diego-gomez-brighton_7438324.jpg?20261220144447",
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-20T16:00:00.000Z"
@@ -388,6 +828,36 @@
   "source": "BBC Sport",
   "category": "Cricket",
   "date": "2026-12-20T14:42:37.000Z"
+ },
+ {
+  "id": "6cd510fcb171d4fe",
+  "title": "How Santiago Espíndola, 18, turned River Plate's season around",
+  "summary": "In danger of missing a second successive Copa Libertadores, River Plate turned to a teenager. Now Santiago Espíndola has Los Millonarios dreaming of continental domination again.",
+  "link": "https://www.espn.com/soccer/story/_/id/50832861/santiago-espindola-river-plate-copa-libertadores",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T14:41:45.000Z"
+ },
+ {
+  "id": "ed649f9559a029f1",
+  "title": "Transfer rumors, news: Real Madrid, Bayern eye Liverpool's Szoboszlai",
+  "summary": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
+  "link": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T14:39:34.000Z"
+ },
+ {
+  "id": "175f17651ecd84b1",
+  "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
+  "summary": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
+  "link": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-20T14:38:58.000Z"
  },
  {
   "id": "9c11ddc39aad0f0f",
@@ -690,6 +1160,16 @@
   "date": "2026-12-20T02:01:00.000Z"
  },
  {
+  "id": "3cdb690b954e088e",
+  "title": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+  "summary": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline.",
+  "link": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-20T01:44:37.000Z"
+ },
+ {
   "id": "57ba1ffe1a65e75d",
   "title": "Donnarumma slips up again to leave questions over Man City keeper",
   "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
@@ -808,6 +1288,26 @@
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-19T22:30:00.000Z"
+ },
+ {
+  "id": "45ecb4481f790633",
+  "title": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
+  "summary": "The NBA is expected to approve ownership groups for Las Vegas and Seattle expansion. Here's what that means for the league and cities involved.",
+  "link": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-19T22:29:27.000Z"
+ },
+ {
+  "id": "ec9f0d09c0a8570f",
+  "title": "2027 NBA draft rankings: Updated top 100 prospects",
+  "summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
+  "link": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-19T22:27:58.000Z"
  },
  {
   "id": "cbf3392797a28a68",
@@ -1480,16 +1980,6 @@
   "date": "2026-12-19T12:42:00.000Z"
  },
  {
-  "id": "77b858069b6896f0",
-  "title": "Sources: NBA, union negotiated minimized Kawhi punishment",
-  "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.",
-  "link": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-19T12:41:17.000Z"
- },
- {
   "id": "d3531299be624212",
   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
@@ -1508,495 +1998,5 @@
   "source": "ESPN",
   "category": "Basketball",
   "date": "2026-12-19T12:41:17.000Z"
- },
- {
-  "id": "d7e8d1ce5697ca71",
-  "title": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
-  "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.",
-  "link": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-19T12:41:17.000Z"
- },
- {
-  "id": "1c76b449de5c929c",
-  "title": "👀 Marks' trade season preview: Players, picks, deals to watch",
-  "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-  "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-19T12:41:17.000Z"
- },
- {
-  "id": "0372ab4cbe50eabf",
-  "title": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-  "summary": "The starting five for the New York Knicks, long a source of championship strength for the franchise, was called out Friday night, after coach Mike Brown watched his club lose to the short-handed Washington Wizards 108-105.",
-  "link": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-19T12:41:17.000Z"
- },
- {
-  "id": "18e748ef6718bde1",
-  "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
-  "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
-  "link": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-19T12:41:17.000Z"
- },
- {
-  "id": "e67a1728133231c0",
-  "title": "Reid wants to stay in Charlotte, says Hornets on right track",
-  "summary": "Naz Reid has been at the center of rampant trade speculation in the past week, but the Hornets' veteran forward says he would prefer to stay in Charlotte.",
-  "link": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-19T12:41:17.000Z"
- },
- {
-  "id": "3fab93b9c53fb935",
-  "title": "Lakers' Thybulle misses second half vs. Wolves with right knee contusion",
-  "summary": "Lakers forward Matisse Thybulle suffered a right knee contusion and missed the second half in Friday's win over the Wolves.",
-  "link": "https://www.espn.com/nba/story/_/id/50824076/lakers-matisse-thybulle-injures-knee-win-timberwolves",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-19T12:41:17.000Z"
- },
- {
-  "id": "95b736e2348e12b8",
-  "title": "🎅 Rating 2026's ugliest Christmas sweaters from top soccer teams",
-  "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-  "link": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:58.000Z"
- },
- {
-  "id": "9cf8ce82d23af239",
-  "title": "'Amazing' Turner can't save New England from latest MLS Cup heartbreak",
-  "summary": "New England Revolution coach Marko Mitrovic hailed goalkeeper Matt Turner for keeping his team in the game despite a 1-0 loss to Vancouver in the MLS Cup final.",
-  "link": "https://www.espn.com/soccer/story/_/id/50824869/matt-turner-mls-cup-final-saves-new-england-revolution-vancouver",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:58.000Z"
- },
- {
-  "id": "8123c887ee98ce8f",
-  "title": "Endrick exiting Madrid? Door 'even more firmly shut,' Mourinho says",
-  "summary": "José Mourinho has said the door is \"even more firmly shut\" to Endrick departing Real Madrid.",
-  "link": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:58.000Z"
- },
- {
-  "id": "7666818096a9e7a2",
-  "title": "Gattuso quips unbeaten leader Lazio met 'safety' after 6-2 rout of Frosinone",
-  "summary": "After unbeaten Serie A leaders Lazio demolished Frosinone 6-2 on Friday, coach Gennaro Gattuso quipped that his side has met only its preseason goal of avoiding relegation.",
-  "link": "https://www.espn.com/soccer/story/_/id/50821749/gattuso-quips-leader-lazio-safety-goal-rout-frosinone",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:58.000Z"
- },
- {
-  "id": "d9fdf6fd13983a29",
-  "title": "Sources: Martínez nears deal to replace Pochettino as USMNT coach",
-  "summary": "The U.S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next USMNT coach.",
-  "link": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:57.000Z"
- },
- {
-  "id": "1bfa9f5b28851e9e",
-  "title": "Pochettino: Transfers not 'the only way' to save Man United",
-  "summary": "Mauricio Pochettino has insisted that spending heavily in January is not the only way to save Manchester United from relegation.",
-  "link": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:57.000Z"
- },
- {
-  "id": "7faaf304fb081d48",
-  "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
-  "summary": "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final.",
-  "link": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:57.000Z"
- },
- {
-  "id": "4da4ec22029f5319",
-  "title": "Vancouver's MLS Cup brings Müller title No. 36, first 'for a whole city'",
-  "summary": "Vancouver Whitecaps star Thomas Müller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the 'first one for a whole city.",
-  "link": "https://www.espn.com/soccer/story/_/id/50825054/thomas-muller-celebrates-36th-career-title-vancouver-mls-cup",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:57.000Z"
- },
- {
-  "id": "1e9a24d011050f5d",
-  "title": "Bayern overcome 'difficult times' to end 'outstanding' year with latest record",
-  "summary": "Bayern Munich coach Vincent Kompany said his team deserved to end an \"outstanding\" year with a victory, while acknowledging their challenging times in recent weeks.",
-  "link": "https://www.espn.com/soccer/story/_/id/50822547/bayern-munich-wereder-bremen-2026-bundesliga-kompany",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:39:57.000Z"
- },
- {
-  "id": "a99254d80fa368e8",
-  "title": "Transfer rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
-  "summary": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
-  "link": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T12:15:01.000Z"
- },
- {
-  "id": "0bafb11bebec4185",
-  "title": "Door 'even more closed' on Endrick exit - Mourinho",
-  "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-19T11:42:40.000Z"
- },
- {
-  "id": "7275a5b20f6d2f6f",
-  "title": "Mavropanos again! West Ham lead at Birmingham LIVE!",
-  "summary": "",
-  "link": "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-jay-stansfield-soungoutou-magassa_7437194.jpg?20261219125110",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-19T11:30:00.000Z"
- },
- {
-  "id": "7c5266cdcc77f377",
-  "title": "Is 'box-office' Brook's form a concern for England?",
-  "summary": "\"It's frightening how good he is and how good he can be.\"",
-  "link": "https://www.skysports.com/cricket/news/12040/13625574/harry-brook-is-box-office-england-batters-test-form-a-concern-after-poor-dismissal-on-day-three-in-johannesburg",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-harry-brook-england_7437144.jpg?20261219115049",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-19T11:21:00.000Z"
- },
- {
-  "id": "b92f51621927ddea",
-  "title": "Ten-man Brentford hit post after Barnes leveller for Newcastle LIVE!",
-  "summary": "",
-  "link": "https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle-united_7437211.jpg?20261219130900",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-19T11:00:00.000Z"
- },
- {
-  "id": "1296bac9ce39325d",
-  "title": "Beauden who? Russell shows off Prem star quality",
-  "summary": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance.",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc92/live/26feab90-fb91-11f1-a1d8-b3d45388d01f.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-19T10:54:13.000Z"
- },
- {
-  "id": "5448c201ce0471bc",
-  "title": "Muller and Gauld help Vancouver win first MLS Cup",
-  "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daac/live/9412fbd0-fb7a-11f1-867e-272f5974891f.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-19T10:38:08.000Z"
- },
- {
-  "id": "221ee9b1e8b50375",
-  "title": "World title storm brewing between Cacace and Ball",
-  "summary": "WBA super-featherweight champion Anthony Cacace and Nick Ball ready to produce a pre-Christmas cracker in Belfast on Saturday.",
-  "link": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb28/live/1f53ebe0-fb13-11f1-a65e-c357c97eeb8b.jpg",
-  "source": "BBC Sport",
-  "category": "Boxing",
-  "date": "2026-12-19T10:29:38.000Z"
- },
- {
-  "id": "94094c5ebd498a08",
-  "title": "Rangers 'deeply concerned' over Rommens penalty denial",
-  "summary": "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfdd/live/c1589430-fb96-11f1-836f-cf986ff6076d.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-19T10:29:06.000Z"
- },
- {
-  "id": "a5e476e18d711f6d",
-  "title": "New Zealand lead despite another Head century",
-  "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb41/live/2b6125e0-fb92-11f1-83aa-1be806eb3ef7.jpg",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-19T10:21:17.000Z"
- },
- {
-  "id": "ba1f63e51542cc75",
-  "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
-  "summary": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
-  "link": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T10:05:34.000Z"
- },
- {
-  "id": "e1af507b1f50c69a",
-  "title": "Football Daily",
-  "summary": "Does the Bournemouth squad believe that they can win the Europa League?",
-  "link": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptztny.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-19T10:00:00.000Z"
- },
- {
-  "id": "c4e1eb3a6637a455",
-  "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-  "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cec/live/e1c66f00-f964-11f1-86f1-6bc2a33d8627.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-19T09:40:07.000Z"
- },
- {
-  "id": "7bc983c786f56562",
-  "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
-  "summary": "",
-  "link": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-  "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-19T09:23:00.000Z"
- },
- {
-  "id": "ef7740e90ebe85ca",
-  "title": "Pietersen's take on Brook being caught behind on the charge",
-  "summary": "Harry Brook advances down the pitch before edging behind to Ryan Rickelton, giving Kagiso Rabada his first wicket of the Test.",
-  "link": "https://www.skysports.com/watch/video/13625560/south-africa-v-england-8211-harry-brook-falls-cheaply-to-kagiso-rabada",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-brook-england_7437115.jpg?20261219091306",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-19T09:05:00.000Z"
- },
- {
-  "id": "66d14c7e6b83d661",
-  "title": "Head hits historic century with Australia-New Zealand second Test even",
-  "summary": "Australia opener Travis Head scored a historic century, his teammate Josh Inglis came agonizingly close with 99 and New Zealand all-rounder Nathan Smith took five wickets to leave the second Test extremely evenly poised after three days at ",
-  "link": "https://www.skysports.com/cricket/news/12040/13625557/travis-head-takes-historic-century-at-the-adelaide-oval-with-australia-and-new-zealand-evenly-poised-in-second-test",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-travis-head-australia_7437104.jpg?20261219093852",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-19T08:50:00.000Z"
- },
- {
-  "id": "c4d643bd33eb77c4",
-  "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-  "summary": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling design",
-  "link": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-  "image": "https://i.guim.co.uk/img/media/46a8675b00738c5ed35a6f7624a3721c3501f746/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=a245ab1d55a8daf7953df7f985104925",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-19T08:00:32.000Z"
- },
- {
-  "id": "a235086f94855021",
-  "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
-  "summary": "Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of ",
-  "link": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
-  "image": "https://i.guim.co.uk/img/media/b8df038a136599d3c7cfee769e30dfb4e32630d5/0_0_6051_4841/master/6051.jpg?width=140&quality=85&auto=format&fit=max&s=2fde9df0abffb377bef87e9f3adaef03",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-19T08:00:31.000Z"
- },
- {
-  "id": "58ccd617fb6573b0",
-  "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-  "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-19T07:39:44.000Z"
- },
- {
-  "id": "44ef4d6136a37db7",
-  "title": "England set South Africa 551 to win after superb Root century LIVE!",
-  "summary": "",
-  "link": "https://www.skysports.com/cricket/live-blog/12040/13625540/south-africa-vs-england-first-test-day-three-live-latest-cricket-score-commentary-video-and-analysis-from-wanderers-stadium-in-johannesburg",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-root-england_7437162.jpg?20261219121857",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-19T07:35:00.000Z"
- },
- {
-  "id": "b79392c515483a1d",
-  "title": "Miller wants AJ fight next: 'I'm ready to negotiate right now!'",
-  "summary": "Jarrell Miller is looking to translate his high ranking with the WBA into a shot at their newly crowned 'super' heavyweight champion Anthony Joshua.",
-  "link": "https://www.skysports.com/boxing/news/12040/13625538/jarrell-miller-wants-anthony-joshua-fight-next-after-tony-yoka-im-ready-to-negotiate-right-now",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jarrell-miller-tony-yoka_7437074.jpg?20261219071540",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-19T07:30:00.000Z"
- },
- {
-  "id": "fa84cabbcaa0f749",
-  "title": "Who am I? Plus today's other quizzes",
-  "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-19T06:30:52.000Z"
- },
- {
-  "id": "f12eb30bba74b180",
-  "title": "The people in football with a mission to save lives",
-  "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-19T06:18:18.000Z"
- },
- {
-  "id": "f390c8b0334ef667",
-  "title": "Is Luka's historic dominance sustainable? Should the Lakers even want it to be?",
-  "summary": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?",
-  "link": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-19T05:30:10.000Z"
- },
- {
-  "id": "75a77d7c284f5914",
-  "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
-  "summary": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter.",
-  "link": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-19T05:07:08.000Z"
- },
- {
-  "id": "a1e2eea379ae1841",
-  "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
-  "summary": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,62",
-  "link": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
-  "image": "https://i.guim.co.uk/img/media/87a7022d4736d7c9b93dcd04812fcad923497bae/216_0_2272_1817/master/2272.jpg?width=140&quality=85&auto=format&fit=max&s=9d86e9602b882e89847f492316c81db4",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-19T04:21:53.000Z"
- },
- {
-  "id": "6cd3e038e7080ad6",
-  "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
-  "summary": "How young defenders and wide areas will define MLS Cup In Vancouver, history honored – and hopefully continued Kick off is 9pm ET/2am GMT at BC Place | Mail Beau 30 - GK Matt Turner (USA) - Revs starter in the late 2010s and early 2020s wen",
-  "link": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
-  "image": "https://i.guim.co.uk/img/media/305d71e7b09137230a7e7258004f1845220ae22a/285_0_3030_2423/master/3030.jpg?width=140&quality=85&auto=format&fit=max&s=d761eaad32963477e28499c384a4cfba",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-19T01:23:48.000Z"
- },
- {
-  "id": "679f54034b721813",
-  "title": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
-  "summary": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
-  "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb35/live/0f0eb590-f707-11f1-a177-cdd300155b36.png",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-19T00:00:00.000Z"
- },
- {
-  "id": "3dbbf21aaf1e23bf",
-  "title": "Sixers beat Thunder in Sydney derby - Big Bash scorecard",
-  "summary": "Latest scorecard as Sydney Thunder face Sydney Sixers in the Big Bash League.",
-  "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f9c/live/109ce8f0-f702-11f1-a177-cdd300155b36.png",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-19T00:00:00.000Z"
- },
- {
-  "id": "9ddc4ebde2425f16",
-  "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
-  "summary": "Michael van Gerwen says it is \"my destiny\" to win a fourth World Darts Championship but is taking \"nothing for granted\".",
-  "link": "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round",
-  "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-michael-van-gerwen_7437029.jpg?20261218230211",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-18T23:40:00.000Z"
- },
- {
-  "id": "175f17651ecd84b1",
-  "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
-  "summary": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
-  "link": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-18T23:35:28.000Z"
- },
- {
-  "id": "f1ab66b168eacf31",
-  "title": "How should USMNT fans feel about Martinez as next coach? Will he succeed?",
-  "summary": "ESPN's experts share their reactions to the expected hiring of Martinez as the USMNT's next coach.",
-  "link": "https://www.espn.com/soccer/story/_/id/50819933/roberto-martinez-coach-united-states-soccer",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-18T23:35:28.000Z"
- },
- {
-  "id": "65e5740dd3c530cd",
-  "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-  "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-  "link": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
-  "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-18T23:18:00.000Z"
- },
- {
-  "id": "df270b4bbc3d8ff0",
-  "title": "Russell leads Bath to record away win at Newcastle",
-  "summary": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
-  "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0689/live/d96bd630-fb29-11f1-8cff-032d5705a4e0.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-18T23:07:20.000Z"
  }
 ]
