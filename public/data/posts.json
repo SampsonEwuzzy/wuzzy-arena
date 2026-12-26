@@ -1,5 +1,175 @@
 [
  {
+  "id": "9e0b75cd8211d9bc",
+  "title": "Who am I? Plus today's other quizzes",
+  "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-26T06:27:25.000Z"
+ },
+ {
+  "id": "e0089eed291d3e7d",
+  "title": "The reasons behind Liverpool's curious running stats",
+  "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-26T06:25:23.000Z"
+ },
+ {
+  "id": "ee650a0d8f0f0f66",
+  "title": "Unlicensed betting sponsors to be banned from Premier League",
+  "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+  "source": "BBC Sport",
+  "category": "Football",
+  "date": "2026-12-26T06:07:10.000Z"
+ },
+ {
+  "id": "dcafc5d50eb1207a",
+  "title": "5 Live Boxing with Steve Bunce",
+  "summary": "Steve Bunce and guests look back on the year through the ten fights that defined 2026.",
+  "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0mhqycn.jpg",
+  "source": "BBC Sport",
+  "category": "Boxing",
+  "date": "2026-12-26T06:00:00.000Z"
+ },
+ {
+  "id": "206d5fd282d3f2d1",
+  "title": "'Put that in the highlights reel!' - The BIGGEST hits from the 2026 Super League season!",
+  "summary": "Check out the biggest hits from this year's Super League season.",
+  "link": "https://www.skysports.com/watch/video/13613546/super-league-the-biggest-hits-from-the-2026-season",
+  "image": "https://e2.365dm.com/26/11/1920x1080/skysports-rugbyleague-superleague_7409499.jpg?20261118114413",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-26T06:00:00.000Z"
+ },
+ {
+  "id": "07a2c5c7015a5841",
+  "title": "Inside one of the fastest Achilles recoveries in NBA history",
+  "summary": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
+  "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T05:51:20.000Z"
+ },
+ {
+  "id": "c47c5ab387fb3e32",
+  "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+  "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
+  "link": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T05:50:39.000Z"
+ },
+ {
+  "id": "4ed3cd4d9c05d9f9",
+  "title": "Durant, sporting KD19s, open to reconciliation with Nike",
+  "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him.",
+  "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "597752b0193d66fd",
+  "title": "📈 Power Rankings: The holiday wish list for each of the 30 teams",
+  "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
+  "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "ec47eb3f84b9795a",
+  "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
+  "summary": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper.",
+  "link": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "df7019150dd35431",
+  "title": "Trent to sign with Blazers after being released by Bucks, sources say",
+  "summary": "The Bucks released Gary Trent Jr. on Friday and Trent now intends to sign a veteran minimum deal with the Trail Blazers, sources told ESPN.",
+  "link": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "53802f1d4b4ebae9",
+  "title": "LeBron gets mixed reception but reflects fondly on time in L.A.",
+  "summary": "LeBron James reflected fondly on his time in L.A. after his first game against the Lakers since departing to Philadelphia in free agency.",
+  "link": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "43c3cf10418a0e37",
+  "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
+  "summary": "Victor Wembanyama and the Spurs played with a \"special anger\" in their NBA Finals rematch, as the Frenchman powered through a physical Knicks defense for 41 points.",
+  "link": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "243f085268364da6",
+  "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
+  "summary": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on Friday.",
+  "link": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "99ab73160a8fed97",
+  "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
+  "summary": "Karl-Anthony Towns said he was 'surprised' by the timing of the Knicks' four-year, $220 million extension after the team made the shocking statement in October that it was halting talks.",
+  "link": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "fbcdf122eb2df516",
+  "title": "Sources: DeRozan, Nuggets exploring split amid frustration over his role",
+  "summary": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
+  "link": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-26T03:55:21.000Z"
+ },
+ {
+  "id": "b549b56009ca4169",
+  "title": "NFL: Allen heroics help Bills end Broncos record on Christmas Day",
+  "summary": "Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining to send the Buffalo Bills to a 24-20 Christmas Day victory over the Broncos and end Denver's NFL record run of 18 consecutive wins in one-score games.",
+  "link": "https://www.skysports.com/nfl/news/12040/13627425/nfl-buffalo-bills-end-denver-broncos-record-to-take-control-of-no-1-seed-after-josh-allens-late-touchdown-pass-to-dj-moore",
+  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-josh-allen-buffalo-bills_7441459.jpg?20261226011724",
+  "source": "Sky Sports",
+  "category": "Football",
+  "date": "2026-12-26T01:14:00.000Z"
+ },
+ {
   "id": "f3f07ac6eea73944",
   "title": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
   "summary": "D'Andre Swift rushed for two touchdowns in the second half as Chicago held off Jordan Love and the Green Bay Packers for a 21-19 victory that clinched a playoff spot for the Bears for the second straight season on Christmas Day.",
@@ -8,6 +178,96 @@
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-25T23:00:00.000Z"
+ },
+ {
+  "id": "5874e249a2a4783d",
+  "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+  "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
+  "link": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
+ },
+ {
+  "id": "e29684686a3ed0c7",
+  "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+  "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
+  "link": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
+ },
+ {
+  "id": "7f17e55ad1aa3a2b",
+  "title": "Pochettino demands 'warriors' in Man United January transfer push",
+  "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+  "link": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
+ },
+ {
+  "id": "7c070a836f11d674",
+  "title": "Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'",
+  "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+  "link": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
+ },
+ {
+  "id": "0c3dae6966a3107a",
+  "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+  "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+  "link": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
+ },
+ {
+  "id": "da988e4be33735ae",
+  "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+  "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+  "link": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
+ },
+ {
+  "id": "a7707d8490d1859a",
+  "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
+  "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
+  "link": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
+ },
+ {
+  "id": "431815813c9b10d7",
+  "title": "Morocco confirms 2023 WWC champion Jorge Vilda's exit two months after replacement",
+  "summary": "The Moroccan Football Federation announced on Thursday the end of Jorge Vilda's tenure as head coach of the Morocco women's national team.",
+  "link": "https://www.espn.com/soccer/story/_/id/50874713/morocco-confirms-jorge-vilda-exit-two-months-replacement",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
+ },
+ {
+  "id": "95b736e2348e12b8",
+  "title": "👕 Bah! Humbug! Rating 2026's ugliest Christmas soccer sweaters",
+  "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+  "link": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T22:48:22.000Z"
  },
  {
   "id": "d605eaa52541da3f",
@@ -30,6 +290,16 @@
   "date": "2026-12-25T22:30:04.000Z"
  },
  {
+  "id": "9a997a7827b986df",
+  "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
+  "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
+  "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-25T21:27:06.000Z"
+ },
+ {
   "id": "572c7a9a67bbcec4",
   "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
   "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not",
@@ -48,6 +318,26 @@
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-25T16:35:00.000Z"
+ },
+ {
+  "id": "5abc99c1d4ff892d",
+  "title": "NBA awards watch: Is Giannis a good long shot bet for MVP? Acuff for ROY?",
+  "summary": "Andre Snellings looks at the updated odds and explains which bets to make and which to avoid.",
+  "link": "https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027",
+  "image": null,
+  "source": "ESPN",
+  "category": "Basketball",
+  "date": "2026-12-25T13:43:42.000Z"
+ },
+ {
+  "id": "db4ed912c0f373b6",
+  "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+  "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+  "link": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T12:47:28.000Z"
  },
  {
   "id": "91ed0d9cb47eeb06",
@@ -138,6 +428,26 @@
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-25T09:00:00.000Z"
+ },
+ {
+  "id": "b51a6161d501f136",
+  "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+  "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
+  "link": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T08:38:12.000Z"
+ },
+ {
+  "id": "77aa5bc58bf333d9",
+  "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
+  "summary": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
+  "link": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-25T08:29:37.000Z"
  },
  {
   "id": "58a266494af1d1ef",
@@ -268,6 +578,16 @@
   "source": "BBC Sport",
   "category": "Football",
   "date": "2026-12-24T18:59:18.000Z"
+ },
+ {
+  "id": "3fa20250a7fffe0f",
+  "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+  "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+  "link": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-24T18:56:38.000Z"
  },
  {
   "id": "6ddb0cf09b2dacb8",
@@ -408,6 +728,26 @@
   "source": "Sky Sports",
   "category": "Football",
   "date": "2026-12-24T15:00:00.000Z"
+ },
+ {
+  "id": "0ebd0a8de2c565b2",
+  "title": "The Premier League has a transfer market bubble ... and it's going to pop",
+  "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.",
+  "link": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-24T14:59:28.000Z"
+ },
+ {
+  "id": "bb02f8999ee42fcd",
+  "title": "January transfer needs for all 20 Premier League teams",
+  "summary": "The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?",
+  "link": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+  "image": null,
+  "source": "ESPN",
+  "category": "Football",
+  "date": "2026-12-24T14:59:28.000Z"
  },
  {
   "id": "0aa2be7ef1fab9b3",
@@ -850,16 +1190,6 @@
   "date": "2026-12-24T06:40:56.000Z"
  },
  {
-  "id": "4ed3cd4d9c05d9f9",
-  "title": "Durant, sporting KD19s, open to reconciliation with Nike",
-  "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him.",
-  "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-24T06:40:56.000Z"
- },
- {
   "id": "13f5bb371b43d469",
   "title": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
   "summary": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
@@ -990,26 +1320,6 @@
   "date": "2026-12-24T01:57:41.000Z"
  },
  {
-  "id": "5874e249a2a4783d",
-  "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
-  "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
-  "link": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-24T01:57:41.000Z"
- },
- {
-  "id": "e29684686a3ed0c7",
-  "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
-  "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
-  "link": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-24T01:57:41.000Z"
- },
- {
   "id": "59b2a2a29fe2b481",
   "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
   "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
@@ -1088,16 +1398,6 @@
   "source": "ESPN",
   "category": "Basketball",
   "date": "2026-12-24T01:07:12.000Z"
- },
- {
-  "id": "597752b0193d66fd",
-  "title": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
-  "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-  "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-24T01:07:04.000Z"
  },
  {
   "id": "12a60b3eecec557a",
@@ -1698,305 +1998,5 @@
   "source": "BBC Sport",
   "category": "Tennis",
   "date": "2026-12-23T11:32:00.000Z"
- },
- {
-  "id": "997ba74d6aaecbf7",
-  "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-  "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-  "link": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-23T11:26:55.000Z"
- },
- {
-  "id": "7e72cf2aefbb2e0b",
-  "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
-  "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-23T11:14:22.000Z"
- },
- {
-  "id": "67b5ce31a9279f27",
-  "title": "The Ireland Rugby Social Podcast",
-  "summary": "The twists, turns and ‘luck’ that have taken him to the top of the game.",
-  "link": "https://www.bbc.co.uk/sounds/play/p0pvsmsl?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pl873w.jpg",
-  "source": "BBC Sport",
-  "category": "Rugby",
-  "date": "2026-12-23T11:11:00.000Z"
- },
- {
-  "id": "748a16b9a0a0c065",
-  "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
-  "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
-  "link": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nico-o-reilly-man-city_7440460.jpg?20261223115508",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-23T10:44:00.000Z"
- },
- {
-  "id": "f75c8a0315d6c7a3",
-  "title": "Jansen returns to Gloucestershire for 2027",
-  "summary": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f74/live/86991eb0-feba-11f1-b629-6b90790b66f4.jpg",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-23T10:34:01.000Z"
- },
- {
-  "id": "883aa71775a6eff5",
-  "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-  "summary": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how the",
-  "link": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-  "image": "https://i.guim.co.uk/img/media/26d61d463409fd207e080e2fe079da13423922b3/81_0_1310_1048/master/1310.jpg?width=140&quality=85&auto=format&fit=max&s=2ef1de4afff7b79e41a4d6ea375b6755",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-23T10:00:31.000Z"
- },
- {
-  "id": "452091b9e770aad2",
-  "title": "Ranking USWNT players: The top 50 Americans in the player pool for the 2027 World Cup",
-  "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans.",
-  "link": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T09:06:39.000Z"
- },
- {
-  "id": "e01baf06c2c55422",
-  "title": "Robinson ranked best bowler in world - two years after nearly retiring",
-  "summary": "Ollie Robinson says being ranked as the world's number one Test bowler makes enduring the hard days of his England exile worthwhile.",
-  "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b211/live/2ffe9730-fed1-11f1-839e-310ed0f73c2d.jpg",
-  "source": "BBC Sport",
-  "category": "Cricket",
-  "date": "2026-12-23T08:45:50.000Z"
- },
- {
-  "id": "c16e4a6756cb8d3b",
-  "title": "Santillan given record ban for doping offences",
-  "summary": "Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences.",
-  "link": "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1293/live/16684270-fea0-11f1-a986-a1980be45793.jpg",
-  "source": "BBC Sport",
-  "category": "Tennis",
-  "date": "2026-12-23T07:40:33.000Z"
- },
- {
-  "id": "d9675118851f1155",
-  "title": "A broken jaw and a thriving business - why is Paul still fighting?",
-  "summary": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
-  "link": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f44e/live/dc2b4730-fa1f-11f1-a380-ff5aea4ad335.jpg",
-  "source": "BBC Sport",
-  "category": "Boxing",
-  "date": "2026-12-23T07:28:17.000Z"
- },
- {
-  "id": "464ed2e188c18579",
-  "title": "The lost art of nicknames, and why Brazilians are dropping them",
-  "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-23T07:20:22.000Z"
- },
- {
-  "id": "429209ca3b7cf346",
-  "title": "Flagg scores 29 points to seal win over Warriors",
-  "summary": "Cooper Flagg marked his 20th birthday with 29 points, seven rebounds and seven assists as the Dallas Mavericks claimed a 128-118 victory over an undermanned Golden State Warriors side without Stephen Curry.",
-  "link": "https://www.skysports.com/basketball/news/12040/13626963/nba-cooper-flagg-leads-dallas-mavericks-to-victory-over-golden-state-warriors-with-29-points-as-steph-curry-sits-out",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-cooper-flagg_7440249.jpg?20261223071430",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-23T07:11:00.000Z"
- },
- {
-  "id": "af56488417c8aeaa",
-  "title": "Who am I? Plus today's other quizzes",
-  "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-23T07:07:41.000Z"
- },
- {
-  "id": "115aded65604660d",
-  "title": "'What happened to us can happen today' - Man Utd's relegation warning",
-  "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-23T06:57:24.000Z"
- },
- {
-  "id": "22381be0fb36c170",
-  "title": "Wilson seals win for New York in feisty first WTGL Final",
-  "summary": "Yana Wilson brought the energy, a touch of sass and, most importantly, an 18-foot par putt for New York to seal a 4-1 victory over Motor City in a feisty opening to the WTGL Finals.",
-  "link": "https://www.skysports.com/golf/news/12040/13626955/wtgl-yana-wilson-secures-victory-for-new-york-over-motor-city-in-feisty-start-to-finals",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-yana-wilson_7440231.jpg?20261223063912",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-23T06:27:00.000Z"
- },
- {
-  "id": "6cfbf75d6fcdf31e",
-  "title": "Van Barneveld sends warning to Ally Pally hopefuls | 'I can still do damage!'",
-  "summary": "Raymond van Barneveld insists he can still ‘do some damage’ at the World Darts Championship, having reached the third round for the first time in three years",
-  "link": "https://www.skysports.com/darts/news/12040/13626874/world-darts-championship-raymond-van-barneveld-warns-he-can-still-do-damage-to-worlds-best-after-reaching-third-round",
-  "image": "https://e2.365dm.com/26/12/1920x1080/skysports-raymond-van-barneveld_7440133.jpg?20261222204559",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-23T06:14:00.000Z"
- },
- {
-  "id": "b3c6daa54899fad3",
-  "title": "After review: a clear and obvious history of football’s first decade with VAR",
-  "summary": "From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March,",
-  "link": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
-  "image": "https://i.guim.co.uk/img/media/75c8eaf64ae22c5bb16dc5c861004b8a662b0132/645_0_4093_3275/master/4093.jpg?width=140&quality=85&auto=format&fit=max&s=b7445c002027ba7629292b43e6a03d24",
-  "source": "The Guardian",
-  "category": "Football",
-  "date": "2026-12-23T06:00:25.000Z"
- },
- {
-  "id": "56bcb4854f2a7f98",
-  "title": "Cameron: I've earned my spot as one of the pound-for-pound best",
-  "summary": "Chantelle Cameron believes she has cemented her place as one the best fighters pound-for-pound in women's boxing.",
-  "link": "https://www.skysports.com/boxing/news/12040/13626891/chantelle-cameron-ive-earned-my-spot-as-one-of-the-pound-for-pound-best-now-whatever-mayer-does-i-can-do-better",
-  "image": "https://e2.365dm.com/26/11/1920x1080/skysports-chantelle-cameron_7405790.jpg?20261125134501",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-23T06:00:00.000Z"
- },
- {
-  "id": "ad4a6914ce4b050b",
-  "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
-  "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
-  "link": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:54:10.000Z"
- },
- {
-  "id": "1a1e5b34cd9feccf",
-  "title": "Man United fans plan another protest before Forest match",
-  "summary": "A new protest from Manchester United fans is being planned around Sunday's clash against Nottingham Forest.",
-  "link": "https://www.espn.com/soccer/story/_/id/50859804/manchester-united-fans-plan-protest-nottingham-forest",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:54:10.000Z"
- },
- {
-  "id": "eefdf100e3cae555",
-  "title": "Gattuso gets first trophy with Lazio in Super Cup win over Inter Milan",
-  "summary": "Gustav Isaksen scored twice and Christos Mandas made a pair of crucial saves as Lazio beat Inter Milan 2-1 to win the Italian Super Cup on Tuesday, making a statement about its Serie A ambitions in the process.",
-  "link": "https://www.espn.com/soccer/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:54:10.000Z"
- },
- {
-  "id": "7e01ca6d6b64f803",
-  "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest in 4 years",
-  "summary": "The Vancouver Whitecaps win over the New England Revolution in last Friday's MLS Cup turned in the league's highest television audience in four years.",
-  "link": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:54:10.000Z"
- },
- {
-  "id": "3dc0c9cd6813e793",
-  "title": "Man City appeal hearing ends, club awaits Premier League rule breaches verdict",
-  "summary": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
-  "link": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:54:10.000Z"
- },
- {
-  "id": "fa15f6652527bfcc",
-  "title": "Sam Kerr returns to Chelsea just six months after move to NWSL",
-  "summary": "Chelsea have announced that their joint all-time top goalscorer Sam Kerr will return to the club just six months after leaving the club as a free agent.",
-  "link": "https://www.espn.com/soccer/story/_/id/50858776/sam-kerr-transfer-chelsea-wsl-gotham-fc",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:54:10.000Z"
- },
- {
-  "id": "c3e03f26b1dae9cf",
-  "title": "Yamal opts for Boca Juniors shirt while on holiday in Dubai",
-  "summary": "Lamine Yamal is continuing his recovery from a hamstring injury in Dubai, where he has swapped Barcelona's colours for a Boca Juniors shirt.",
-  "link": "https://www.espn.com/soccer/story/_/id/50857006/barcelona-lamine-yamal-sports-boca-juniors-dubai",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:54:10.000Z"
- },
- {
-  "id": "9d89c74984d40c2d",
-  "title": "Sources: Richarlison verbally agrees to leave Tottenham for Trabzonspor",
-  "summary": "Richarlison has verbally agreed to join Trabzonspor as Tottenham finalise a deal worth around €12million, sources have told ESPN.",
-  "link": "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:54:10.000Z"
- },
- {
-  "id": "00afa4437977d194",
-  "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
-  "summary": "Manchester United are interested in reuniting Antonee Robinson with Mauricio Pochettino. Transfer Talk has the latest.",
-  "link": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-  "image": null,
-  "source": "ESPN",
-  "category": "Football",
-  "date": "2026-12-23T00:45:23.000Z"
- },
- {
-  "id": "60aba9a9895f9ca9",
-  "title": "Ruiz leaves Brighton after only four months",
-  "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
-  "source": "BBC Sport",
-  "category": "Football",
-  "date": "2026-12-23T00:14:21.000Z"
- },
- {
-  "id": "209f2d260dfc034b",
-  "title": "Where to watch 2026 NBA 'Dunk the Halls' Christmas game",
-  "summary": "Here's what to know about the animated showdown between the Knicks and Spurs.",
-  "link": "https://www.espn.com/nba/story/_/id/50861200/where-watch-2026-nba-dunk-halls-christmas-game",
-  "image": null,
-  "source": "ESPN",
-  "category": "Basketball",
-  "date": "2026-12-23T00:08:32.000Z"
- },
- {
-  "id": "8e7972b47bb04ac3",
-  "title": "Sky secures 2027 British & Irish Lions Women's, 2029 Men's tours of NZ",
-  "summary": "Sky Sports has secured the rights to the historic first Howden British & Irish Lions Women's tour of New Zealand in 2027, as well as the Men's tour to New Zealand in 2029.",
-  "link": "https://www.skysports.com/rugby-union/news/12040/13622278/british-and-irish-lions-sky-sports-secures-rights-to-2027-howden-womens-and-2029-mens-tours-of-new-zealand",
-  "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lions-women-rugby_7429558.png?20261210121844",
-  "source": "Sky Sports",
-  "category": "Football",
-  "date": "2026-12-23T00:01:00.000Z"
  }
 ]
